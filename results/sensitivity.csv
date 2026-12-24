@@ -1,0 +1,1693 @@
+analysis,setting,model,condition,metric,value,main
+hallucination,"CR>2.40, len>1.5x",ft-base,babble_snr0,hall_%,2.5,False
+hallucination,"CR>2.40, len>1.5x",ft-base,babble_snr10,hall_%,7.5,False
+hallucination,"CR>2.40, len>1.5x",ft-base,babble_snr20,hall_%,8.0,False
+hallucination,"CR>2.40, len>1.5x",ft-base,babble_snr5,hall_%,4.5,False
+hallucination,"CR>2.40, len>1.5x",ft-base,clean,hall_%,6.0,False
+hallucination,"CR>2.40, len>1.5x",ft-base,gsm,hall_%,5.0,False
+hallucination,"CR>2.40, len>1.5x",ft-base,mulaw,hall_%,6.0,False
+hallucination,"CR>2.40, len>1.5x",ft-base,nb8k,hall_%,4.5,False
+hallucination,"CR>2.40, len>1.5x",ft-base,opus_16k,hall_%,6.0,False
+hallucination,"CR>2.40, len>1.5x",ft-base,opus_8k,hall_%,6.5,False
+hallucination,"CR>2.40, len>1.5x",ft-base,phone_call,hall_%,4.5,False
+hallucination,"CR>2.40, len>1.5x",ft-base,white_snr0,hall_%,5.5,False
+hallucination,"CR>2.40, len>1.5x",ft-base,white_snr10,hall_%,6.0,False
+hallucination,"CR>2.40, len>1.5x",ft-base,white_snr20,hall_%,7.0,False
+hallucination,"CR>2.40, len>1.5x",ft-base,white_snr5,hall_%,6.0,False
+hallucination,"CR>2.40, len>1.5x",ft-small,babble_snr0,hall_%,3.0,False
+hallucination,"CR>2.40, len>1.5x",ft-small,babble_snr10,hall_%,5.0,False
+hallucination,"CR>2.40, len>1.5x",ft-small,babble_snr20,hall_%,5.0,False
+hallucination,"CR>2.40, len>1.5x",ft-small,babble_snr5,hall_%,6.5,False
+hallucination,"CR>2.40, len>1.5x",ft-small,clean,hall_%,4.0,False
+hallucination,"CR>2.40, len>1.5x",ft-small,gsm,hall_%,5.0,False
+hallucination,"CR>2.40, len>1.5x",ft-small,mulaw,hall_%,4.5,False
+hallucination,"CR>2.40, len>1.5x",ft-small,nb8k,hall_%,6.5,False
+hallucination,"CR>2.40, len>1.5x",ft-small,opus_16k,hall_%,4.5,False
+hallucination,"CR>2.40, len>1.5x",ft-small,opus_8k,hall_%,6.0,False
+hallucination,"CR>2.40, len>1.5x",ft-small,phone_call,hall_%,6.5,False
+hallucination,"CR>2.40, len>1.5x",ft-small,white_snr0,hall_%,7.0,False
+hallucination,"CR>2.40, len>1.5x",ft-small,white_snr10,hall_%,4.5,False
+hallucination,"CR>2.40, len>1.5x",ft-small,white_snr20,hall_%,5.5,False
+hallucination,"CR>2.40, len>1.5x",ft-small,white_snr5,hall_%,5.5,False
+hallucination,"CR>2.40, len>1.5x",ft-tiny,babble_snr0,hall_%,7.0,False
+hallucination,"CR>2.40, len>1.5x",ft-tiny,babble_snr10,hall_%,7.0,False
+hallucination,"CR>2.40, len>1.5x",ft-tiny,babble_snr20,hall_%,6.0,False
+hallucination,"CR>2.40, len>1.5x",ft-tiny,babble_snr5,hall_%,2.5,False
+hallucination,"CR>2.40, len>1.5x",ft-tiny,clean,hall_%,5.5,False
+hallucination,"CR>2.40, len>1.5x",ft-tiny,gsm,hall_%,6.0,False
+hallucination,"CR>2.40, len>1.5x",ft-tiny,mulaw,hall_%,6.5,False
+hallucination,"CR>2.40, len>1.5x",ft-tiny,nb8k,hall_%,7.5,False
+hallucination,"CR>2.40, len>1.5x",ft-tiny,opus_16k,hall_%,7.0,False
+hallucination,"CR>2.40, len>1.5x",ft-tiny,opus_8k,hall_%,7.0,False
+hallucination,"CR>2.40, len>1.5x",ft-tiny,phone_call,hall_%,4.0,False
+hallucination,"CR>2.40, len>1.5x",ft-tiny,white_snr0,hall_%,14.0,False
+hallucination,"CR>2.40, len>1.5x",ft-tiny,white_snr10,hall_%,7.0,False
+hallucination,"CR>2.40, len>1.5x",ft-tiny,white_snr20,hall_%,6.5,False
+hallucination,"CR>2.40, len>1.5x",ft-tiny,white_snr5,hall_%,6.5,False
+hallucination,"CR>2.40, len>1.5x",zs-base,clean,hall_%,29.5,False
+hallucination,"CR>2.40, len>1.5x",zs-small,clean,hall_%,80.5,False
+hallucination,"CR>2.40, len>1.5x",zs-tiny,clean,hall_%,55.0,False
+hallucination,"CR>2.40, len>2.0x",ft-base,babble_snr0,hall_%,2.5,False
+hallucination,"CR>2.40, len>2.0x",ft-base,babble_snr10,hall_%,7.5,False
+hallucination,"CR>2.40, len>2.0x",ft-base,babble_snr20,hall_%,8.0,False
+hallucination,"CR>2.40, len>2.0x",ft-base,babble_snr5,hall_%,4.5,False
+hallucination,"CR>2.40, len>2.0x",ft-base,clean,hall_%,6.0,False
+hallucination,"CR>2.40, len>2.0x",ft-base,gsm,hall_%,5.0,False
+hallucination,"CR>2.40, len>2.0x",ft-base,mulaw,hall_%,6.0,False
+hallucination,"CR>2.40, len>2.0x",ft-base,nb8k,hall_%,4.5,False
+hallucination,"CR>2.40, len>2.0x",ft-base,opus_16k,hall_%,6.0,False
+hallucination,"CR>2.40, len>2.0x",ft-base,opus_8k,hall_%,6.5,False
+hallucination,"CR>2.40, len>2.0x",ft-base,phone_call,hall_%,4.5,False
+hallucination,"CR>2.40, len>2.0x",ft-base,white_snr0,hall_%,5.5,False
+hallucination,"CR>2.40, len>2.0x",ft-base,white_snr10,hall_%,6.0,False
+hallucination,"CR>2.40, len>2.0x",ft-base,white_snr20,hall_%,7.0,False
+hallucination,"CR>2.40, len>2.0x",ft-base,white_snr5,hall_%,6.0,False
+hallucination,"CR>2.40, len>2.0x",ft-small,babble_snr0,hall_%,3.0,False
+hallucination,"CR>2.40, len>2.0x",ft-small,babble_snr10,hall_%,5.0,False
+hallucination,"CR>2.40, len>2.0x",ft-small,babble_snr20,hall_%,5.0,False
+hallucination,"CR>2.40, len>2.0x",ft-small,babble_snr5,hall_%,6.5,False
+hallucination,"CR>2.40, len>2.0x",ft-small,clean,hall_%,4.0,False
+hallucination,"CR>2.40, len>2.0x",ft-small,gsm,hall_%,5.0,False
+hallucination,"CR>2.40, len>2.0x",ft-small,mulaw,hall_%,4.5,False
+hallucination,"CR>2.40, len>2.0x",ft-small,nb8k,hall_%,6.5,False
+hallucination,"CR>2.40, len>2.0x",ft-small,opus_16k,hall_%,4.5,False
+hallucination,"CR>2.40, len>2.0x",ft-small,opus_8k,hall_%,6.0,False
+hallucination,"CR>2.40, len>2.0x",ft-small,phone_call,hall_%,6.5,False
+hallucination,"CR>2.40, len>2.0x",ft-small,white_snr0,hall_%,7.0,False
+hallucination,"CR>2.40, len>2.0x",ft-small,white_snr10,hall_%,4.5,False
+hallucination,"CR>2.40, len>2.0x",ft-small,white_snr20,hall_%,5.5,False
+hallucination,"CR>2.40, len>2.0x",ft-small,white_snr5,hall_%,5.5,False
+hallucination,"CR>2.40, len>2.0x",ft-tiny,babble_snr0,hall_%,7.0,False
+hallucination,"CR>2.40, len>2.0x",ft-tiny,babble_snr10,hall_%,7.0,False
+hallucination,"CR>2.40, len>2.0x",ft-tiny,babble_snr20,hall_%,6.0,False
+hallucination,"CR>2.40, len>2.0x",ft-tiny,babble_snr5,hall_%,2.5,False
+hallucination,"CR>2.40, len>2.0x",ft-tiny,clean,hall_%,5.5,False
+hallucination,"CR>2.40, len>2.0x",ft-tiny,gsm,hall_%,6.0,False
+hallucination,"CR>2.40, len>2.0x",ft-tiny,mulaw,hall_%,6.5,False
+hallucination,"CR>2.40, len>2.0x",ft-tiny,nb8k,hall_%,7.5,False
+hallucination,"CR>2.40, len>2.0x",ft-tiny,opus_16k,hall_%,7.0,False
+hallucination,"CR>2.40, len>2.0x",ft-tiny,opus_8k,hall_%,6.5,False
+hallucination,"CR>2.40, len>2.0x",ft-tiny,phone_call,hall_%,4.0,False
+hallucination,"CR>2.40, len>2.0x",ft-tiny,white_snr0,hall_%,13.5,False
+hallucination,"CR>2.40, len>2.0x",ft-tiny,white_snr10,hall_%,7.0,False
+hallucination,"CR>2.40, len>2.0x",ft-tiny,white_snr20,hall_%,6.5,False
+hallucination,"CR>2.40, len>2.0x",ft-tiny,white_snr5,hall_%,6.5,False
+hallucination,"CR>2.40, len>2.0x",zs-base,clean,hall_%,23.5,False
+hallucination,"CR>2.40, len>2.0x",zs-small,clean,hall_%,80.0,False
+hallucination,"CR>2.40, len>2.0x",zs-tiny,clean,hall_%,47.0,False
+hallucination,"CR>2.40, len>3.0x",ft-base,babble_snr0,hall_%,2.5,False
+hallucination,"CR>2.40, len>3.0x",ft-base,babble_snr10,hall_%,7.5,False
+hallucination,"CR>2.40, len>3.0x",ft-base,babble_snr20,hall_%,8.0,False
+hallucination,"CR>2.40, len>3.0x",ft-base,babble_snr5,hall_%,4.5,False
+hallucination,"CR>2.40, len>3.0x",ft-base,clean,hall_%,6.0,False
+hallucination,"CR>2.40, len>3.0x",ft-base,gsm,hall_%,5.0,False
+hallucination,"CR>2.40, len>3.0x",ft-base,mulaw,hall_%,6.0,False
+hallucination,"CR>2.40, len>3.0x",ft-base,nb8k,hall_%,4.5,False
+hallucination,"CR>2.40, len>3.0x",ft-base,opus_16k,hall_%,6.0,False
+hallucination,"CR>2.40, len>3.0x",ft-base,opus_8k,hall_%,6.5,False
+hallucination,"CR>2.40, len>3.0x",ft-base,phone_call,hall_%,4.5,False
+hallucination,"CR>2.40, len>3.0x",ft-base,white_snr0,hall_%,5.5,False
+hallucination,"CR>2.40, len>3.0x",ft-base,white_snr10,hall_%,6.0,False
+hallucination,"CR>2.40, len>3.0x",ft-base,white_snr20,hall_%,7.0,False
+hallucination,"CR>2.40, len>3.0x",ft-base,white_snr5,hall_%,6.0,False
+hallucination,"CR>2.40, len>3.0x",ft-small,babble_snr0,hall_%,3.0,False
+hallucination,"CR>2.40, len>3.0x",ft-small,babble_snr10,hall_%,5.0,False
+hallucination,"CR>2.40, len>3.0x",ft-small,babble_snr20,hall_%,5.0,False
+hallucination,"CR>2.40, len>3.0x",ft-small,babble_snr5,hall_%,6.5,False
+hallucination,"CR>2.40, len>3.0x",ft-small,clean,hall_%,4.0,False
+hallucination,"CR>2.40, len>3.0x",ft-small,gsm,hall_%,5.0,False
+hallucination,"CR>2.40, len>3.0x",ft-small,mulaw,hall_%,4.5,False
+hallucination,"CR>2.40, len>3.0x",ft-small,nb8k,hall_%,6.5,False
+hallucination,"CR>2.40, len>3.0x",ft-small,opus_16k,hall_%,4.5,False
+hallucination,"CR>2.40, len>3.0x",ft-small,opus_8k,hall_%,6.0,False
+hallucination,"CR>2.40, len>3.0x",ft-small,phone_call,hall_%,6.5,False
+hallucination,"CR>2.40, len>3.0x",ft-small,white_snr0,hall_%,7.0,False
+hallucination,"CR>2.40, len>3.0x",ft-small,white_snr10,hall_%,4.5,False
+hallucination,"CR>2.40, len>3.0x",ft-small,white_snr20,hall_%,5.5,False
+hallucination,"CR>2.40, len>3.0x",ft-small,white_snr5,hall_%,5.5,False
+hallucination,"CR>2.40, len>3.0x",ft-tiny,babble_snr0,hall_%,7.0,False
+hallucination,"CR>2.40, len>3.0x",ft-tiny,babble_snr10,hall_%,7.0,False
+hallucination,"CR>2.40, len>3.0x",ft-tiny,babble_snr20,hall_%,6.0,False
+hallucination,"CR>2.40, len>3.0x",ft-tiny,babble_snr5,hall_%,2.5,False
+hallucination,"CR>2.40, len>3.0x",ft-tiny,clean,hall_%,5.5,False
+hallucination,"CR>2.40, len>3.0x",ft-tiny,gsm,hall_%,6.0,False
+hallucination,"CR>2.40, len>3.0x",ft-tiny,mulaw,hall_%,6.5,False
+hallucination,"CR>2.40, len>3.0x",ft-tiny,nb8k,hall_%,7.5,False
+hallucination,"CR>2.40, len>3.0x",ft-tiny,opus_16k,hall_%,7.0,False
+hallucination,"CR>2.40, len>3.0x",ft-tiny,opus_8k,hall_%,6.5,False
+hallucination,"CR>2.40, len>3.0x",ft-tiny,phone_call,hall_%,4.0,False
+hallucination,"CR>2.40, len>3.0x",ft-tiny,white_snr0,hall_%,13.5,False
+hallucination,"CR>2.40, len>3.0x",ft-tiny,white_snr10,hall_%,7.0,False
+hallucination,"CR>2.40, len>3.0x",ft-tiny,white_snr20,hall_%,6.5,False
+hallucination,"CR>2.40, len>3.0x",ft-tiny,white_snr5,hall_%,6.5,False
+hallucination,"CR>2.40, len>3.0x",zs-base,clean,hall_%,23.5,False
+hallucination,"CR>2.40, len>3.0x",zs-small,clean,hall_%,80.0,False
+hallucination,"CR>2.40, len>3.0x",zs-tiny,clean,hall_%,47.0,False
+hallucination,"CR>2.95, len>1.5x",ft-base,babble_snr0,hall_%,1.0,False
+hallucination,"CR>2.95, len>1.5x",ft-base,babble_snr10,hall_%,0.0,False
+hallucination,"CR>2.95, len>1.5x",ft-base,babble_snr20,hall_%,0.0,False
+hallucination,"CR>2.95, len>1.5x",ft-base,babble_snr5,hall_%,0.0,False
+hallucination,"CR>2.95, len>1.5x",ft-base,clean,hall_%,0.0,False
+hallucination,"CR>2.95, len>1.5x",ft-base,gsm,hall_%,0.0,False
+hallucination,"CR>2.95, len>1.5x",ft-base,mulaw,hall_%,0.0,False
+hallucination,"CR>2.95, len>1.5x",ft-base,nb8k,hall_%,0.0,False
+hallucination,"CR>2.95, len>1.5x",ft-base,opus_16k,hall_%,0.0,False
+hallucination,"CR>2.95, len>1.5x",ft-base,opus_8k,hall_%,0.0,False
+hallucination,"CR>2.95, len>1.5x",ft-base,phone_call,hall_%,0.0,False
+hallucination,"CR>2.95, len>1.5x",ft-base,white_snr0,hall_%,0.5,False
+hallucination,"CR>2.95, len>1.5x",ft-base,white_snr10,hall_%,0.0,False
+hallucination,"CR>2.95, len>1.5x",ft-base,white_snr20,hall_%,0.0,False
+hallucination,"CR>2.95, len>1.5x",ft-base,white_snr5,hall_%,0.0,False
+hallucination,"CR>2.95, len>1.5x",ft-small,babble_snr0,hall_%,1.0,False
+hallucination,"CR>2.95, len>1.5x",ft-small,babble_snr10,hall_%,0.0,False
+hallucination,"CR>2.95, len>1.5x",ft-small,babble_snr20,hall_%,0.5,False
+hallucination,"CR>2.95, len>1.5x",ft-small,babble_snr5,hall_%,0.5,False
+hallucination,"CR>2.95, len>1.5x",ft-small,clean,hall_%,0.0,False
+hallucination,"CR>2.95, len>1.5x",ft-small,gsm,hall_%,0.0,False
+hallucination,"CR>2.95, len>1.5x",ft-small,mulaw,hall_%,0.0,False
+hallucination,"CR>2.95, len>1.5x",ft-small,nb8k,hall_%,0.5,False
+hallucination,"CR>2.95, len>1.5x",ft-small,opus_16k,hall_%,0.0,False
+hallucination,"CR>2.95, len>1.5x",ft-small,opus_8k,hall_%,0.5,False
+hallucination,"CR>2.95, len>1.5x",ft-small,phone_call,hall_%,0.5,False
+hallucination,"CR>2.95, len>1.5x",ft-small,white_snr0,hall_%,1.0,False
+hallucination,"CR>2.95, len>1.5x",ft-small,white_snr10,hall_%,0.0,False
+hallucination,"CR>2.95, len>1.5x",ft-small,white_snr20,hall_%,0.5,False
+hallucination,"CR>2.95, len>1.5x",ft-small,white_snr5,hall_%,0.5,False
+hallucination,"CR>2.95, len>1.5x",ft-tiny,babble_snr0,hall_%,3.5,False
+hallucination,"CR>2.95, len>1.5x",ft-tiny,babble_snr10,hall_%,0.0,False
+hallucination,"CR>2.95, len>1.5x",ft-tiny,babble_snr20,hall_%,0.0,False
+hallucination,"CR>2.95, len>1.5x",ft-tiny,babble_snr5,hall_%,0.0,False
+hallucination,"CR>2.95, len>1.5x",ft-tiny,clean,hall_%,0.0,False
+hallucination,"CR>2.95, len>1.5x",ft-tiny,gsm,hall_%,0.0,False
+hallucination,"CR>2.95, len>1.5x",ft-tiny,mulaw,hall_%,0.0,False
+hallucination,"CR>2.95, len>1.5x",ft-tiny,nb8k,hall_%,0.0,False
+hallucination,"CR>2.95, len>1.5x",ft-tiny,opus_16k,hall_%,0.0,False
+hallucination,"CR>2.95, len>1.5x",ft-tiny,opus_8k,hall_%,0.5,False
+hallucination,"CR>2.95, len>1.5x",ft-tiny,phone_call,hall_%,1.0,False
+hallucination,"CR>2.95, len>1.5x",ft-tiny,white_snr0,hall_%,6.5,False
+hallucination,"CR>2.95, len>1.5x",ft-tiny,white_snr10,hall_%,0.0,False
+hallucination,"CR>2.95, len>1.5x",ft-tiny,white_snr20,hall_%,0.0,False
+hallucination,"CR>2.95, len>1.5x",ft-tiny,white_snr5,hall_%,0.0,False
+hallucination,"CR>2.95, len>1.5x",zs-base,clean,hall_%,28.0,False
+hallucination,"CR>2.95, len>1.5x",zs-small,clean,hall_%,80.5,False
+hallucination,"CR>2.95, len>1.5x",zs-tiny,clean,hall_%,55.0,False
+hallucination,"CR>2.95, len>2.0x",ft-base,babble_snr0,hall_%,1.0,True
+hallucination,"CR>2.95, len>2.0x",ft-base,babble_snr10,hall_%,0.0,True
+hallucination,"CR>2.95, len>2.0x",ft-base,babble_snr20,hall_%,0.0,True
+hallucination,"CR>2.95, len>2.0x",ft-base,babble_snr5,hall_%,0.0,True
+hallucination,"CR>2.95, len>2.0x",ft-base,clean,hall_%,0.0,True
+hallucination,"CR>2.95, len>2.0x",ft-base,gsm,hall_%,0.0,True
+hallucination,"CR>2.95, len>2.0x",ft-base,mulaw,hall_%,0.0,True
+hallucination,"CR>2.95, len>2.0x",ft-base,nb8k,hall_%,0.0,True
+hallucination,"CR>2.95, len>2.0x",ft-base,opus_16k,hall_%,0.0,True
+hallucination,"CR>2.95, len>2.0x",ft-base,opus_8k,hall_%,0.0,True
+hallucination,"CR>2.95, len>2.0x",ft-base,phone_call,hall_%,0.0,True
+hallucination,"CR>2.95, len>2.0x",ft-base,white_snr0,hall_%,0.5,True
+hallucination,"CR>2.95, len>2.0x",ft-base,white_snr10,hall_%,0.0,True
+hallucination,"CR>2.95, len>2.0x",ft-base,white_snr20,hall_%,0.0,True
+hallucination,"CR>2.95, len>2.0x",ft-base,white_snr5,hall_%,0.0,True
+hallucination,"CR>2.95, len>2.0x",ft-small,babble_snr0,hall_%,1.0,True
+hallucination,"CR>2.95, len>2.0x",ft-small,babble_snr10,hall_%,0.0,True
+hallucination,"CR>2.95, len>2.0x",ft-small,babble_snr20,hall_%,0.0,True
+hallucination,"CR>2.95, len>2.0x",ft-small,babble_snr5,hall_%,0.5,True
+hallucination,"CR>2.95, len>2.0x",ft-small,clean,hall_%,0.0,True
+hallucination,"CR>2.95, len>2.0x",ft-small,gsm,hall_%,0.0,True
+hallucination,"CR>2.95, len>2.0x",ft-small,mulaw,hall_%,0.0,True
+hallucination,"CR>2.95, len>2.0x",ft-small,nb8k,hall_%,0.5,True
+hallucination,"CR>2.95, len>2.0x",ft-small,opus_16k,hall_%,0.0,True
+hallucination,"CR>2.95, len>2.0x",ft-small,opus_8k,hall_%,0.0,True
+hallucination,"CR>2.95, len>2.0x",ft-small,phone_call,hall_%,0.0,True
+hallucination,"CR>2.95, len>2.0x",ft-small,white_snr0,hall_%,1.0,True
+hallucination,"CR>2.95, len>2.0x",ft-small,white_snr10,hall_%,0.0,True
+hallucination,"CR>2.95, len>2.0x",ft-small,white_snr20,hall_%,0.5,True
+hallucination,"CR>2.95, len>2.0x",ft-small,white_snr5,hall_%,0.0,True
+hallucination,"CR>2.95, len>2.0x",ft-tiny,babble_snr0,hall_%,3.0,True
+hallucination,"CR>2.95, len>2.0x",ft-tiny,babble_snr10,hall_%,0.0,True
+hallucination,"CR>2.95, len>2.0x",ft-tiny,babble_snr20,hall_%,0.0,True
+hallucination,"CR>2.95, len>2.0x",ft-tiny,babble_snr5,hall_%,0.0,True
+hallucination,"CR>2.95, len>2.0x",ft-tiny,clean,hall_%,0.0,True
+hallucination,"CR>2.95, len>2.0x",ft-tiny,gsm,hall_%,0.0,True
+hallucination,"CR>2.95, len>2.0x",ft-tiny,mulaw,hall_%,0.0,True
+hallucination,"CR>2.95, len>2.0x",ft-tiny,nb8k,hall_%,0.0,True
+hallucination,"CR>2.95, len>2.0x",ft-tiny,opus_16k,hall_%,0.0,True
+hallucination,"CR>2.95, len>2.0x",ft-tiny,opus_8k,hall_%,0.0,True
+hallucination,"CR>2.95, len>2.0x",ft-tiny,phone_call,hall_%,1.0,True
+hallucination,"CR>2.95, len>2.0x",ft-tiny,white_snr0,hall_%,6.0,True
+hallucination,"CR>2.95, len>2.0x",ft-tiny,white_snr10,hall_%,0.0,True
+hallucination,"CR>2.95, len>2.0x",ft-tiny,white_snr20,hall_%,0.0,True
+hallucination,"CR>2.95, len>2.0x",ft-tiny,white_snr5,hall_%,0.0,True
+hallucination,"CR>2.95, len>2.0x",zs-base,clean,hall_%,22.0,True
+hallucination,"CR>2.95, len>2.0x",zs-small,clean,hall_%,80.0,True
+hallucination,"CR>2.95, len>2.0x",zs-tiny,clean,hall_%,47.0,True
+hallucination,"CR>2.95, len>3.0x",ft-base,babble_snr0,hall_%,1.0,False
+hallucination,"CR>2.95, len>3.0x",ft-base,babble_snr10,hall_%,0.0,False
+hallucination,"CR>2.95, len>3.0x",ft-base,babble_snr20,hall_%,0.0,False
+hallucination,"CR>2.95, len>3.0x",ft-base,babble_snr5,hall_%,0.0,False
+hallucination,"CR>2.95, len>3.0x",ft-base,clean,hall_%,0.0,False
+hallucination,"CR>2.95, len>3.0x",ft-base,gsm,hall_%,0.0,False
+hallucination,"CR>2.95, len>3.0x",ft-base,mulaw,hall_%,0.0,False
+hallucination,"CR>2.95, len>3.0x",ft-base,nb8k,hall_%,0.0,False
+hallucination,"CR>2.95, len>3.0x",ft-base,opus_16k,hall_%,0.0,False
+hallucination,"CR>2.95, len>3.0x",ft-base,opus_8k,hall_%,0.0,False
+hallucination,"CR>2.95, len>3.0x",ft-base,phone_call,hall_%,0.0,False
+hallucination,"CR>2.95, len>3.0x",ft-base,white_snr0,hall_%,0.5,False
+hallucination,"CR>2.95, len>3.0x",ft-base,white_snr10,hall_%,0.0,False
+hallucination,"CR>2.95, len>3.0x",ft-base,white_snr20,hall_%,0.0,False
+hallucination,"CR>2.95, len>3.0x",ft-base,white_snr5,hall_%,0.0,False
+hallucination,"CR>2.95, len>3.0x",ft-small,babble_snr0,hall_%,1.0,False
+hallucination,"CR>2.95, len>3.0x",ft-small,babble_snr10,hall_%,0.0,False
+hallucination,"CR>2.95, len>3.0x",ft-small,babble_snr20,hall_%,0.0,False
+hallucination,"CR>2.95, len>3.0x",ft-small,babble_snr5,hall_%,0.5,False
+hallucination,"CR>2.95, len>3.0x",ft-small,clean,hall_%,0.0,False
+hallucination,"CR>2.95, len>3.0x",ft-small,gsm,hall_%,0.0,False
+hallucination,"CR>2.95, len>3.0x",ft-small,mulaw,hall_%,0.0,False
+hallucination,"CR>2.95, len>3.0x",ft-small,nb8k,hall_%,0.5,False
+hallucination,"CR>2.95, len>3.0x",ft-small,opus_16k,hall_%,0.0,False
+hallucination,"CR>2.95, len>3.0x",ft-small,opus_8k,hall_%,0.0,False
+hallucination,"CR>2.95, len>3.0x",ft-small,phone_call,hall_%,0.0,False
+hallucination,"CR>2.95, len>3.0x",ft-small,white_snr0,hall_%,1.0,False
+hallucination,"CR>2.95, len>3.0x",ft-small,white_snr10,hall_%,0.0,False
+hallucination,"CR>2.95, len>3.0x",ft-small,white_snr20,hall_%,0.5,False
+hallucination,"CR>2.95, len>3.0x",ft-small,white_snr5,hall_%,0.0,False
+hallucination,"CR>2.95, len>3.0x",ft-tiny,babble_snr0,hall_%,3.0,False
+hallucination,"CR>2.95, len>3.0x",ft-tiny,babble_snr10,hall_%,0.0,False
+hallucination,"CR>2.95, len>3.0x",ft-tiny,babble_snr20,hall_%,0.0,False
+hallucination,"CR>2.95, len>3.0x",ft-tiny,babble_snr5,hall_%,0.0,False
+hallucination,"CR>2.95, len>3.0x",ft-tiny,clean,hall_%,0.0,False
+hallucination,"CR>2.95, len>3.0x",ft-tiny,gsm,hall_%,0.0,False
+hallucination,"CR>2.95, len>3.0x",ft-tiny,mulaw,hall_%,0.0,False
+hallucination,"CR>2.95, len>3.0x",ft-tiny,nb8k,hall_%,0.0,False
+hallucination,"CR>2.95, len>3.0x",ft-tiny,opus_16k,hall_%,0.0,False
+hallucination,"CR>2.95, len>3.0x",ft-tiny,opus_8k,hall_%,0.0,False
+hallucination,"CR>2.95, len>3.0x",ft-tiny,phone_call,hall_%,1.0,False
+hallucination,"CR>2.95, len>3.0x",ft-tiny,white_snr0,hall_%,6.0,False
+hallucination,"CR>2.95, len>3.0x",ft-tiny,white_snr10,hall_%,0.0,False
+hallucination,"CR>2.95, len>3.0x",ft-tiny,white_snr20,hall_%,0.0,False
+hallucination,"CR>2.95, len>3.0x",ft-tiny,white_snr5,hall_%,0.0,False
+hallucination,"CR>2.95, len>3.0x",zs-base,clean,hall_%,22.0,False
+hallucination,"CR>2.95, len>3.0x",zs-small,clean,hall_%,80.0,False
+hallucination,"CR>2.95, len>3.0x",zs-tiny,clean,hall_%,47.0,False
+hallucination,"CR>3.50, len>1.5x",ft-base,babble_snr0,hall_%,1.0,False
+hallucination,"CR>3.50, len>1.5x",ft-base,babble_snr10,hall_%,0.0,False
+hallucination,"CR>3.50, len>1.5x",ft-base,babble_snr20,hall_%,0.0,False
+hallucination,"CR>3.50, len>1.5x",ft-base,babble_snr5,hall_%,0.0,False
+hallucination,"CR>3.50, len>1.5x",ft-base,clean,hall_%,0.0,False
+hallucination,"CR>3.50, len>1.5x",ft-base,gsm,hall_%,0.0,False
+hallucination,"CR>3.50, len>1.5x",ft-base,mulaw,hall_%,0.0,False
+hallucination,"CR>3.50, len>1.5x",ft-base,nb8k,hall_%,0.0,False
+hallucination,"CR>3.50, len>1.5x",ft-base,opus_16k,hall_%,0.0,False
+hallucination,"CR>3.50, len>1.5x",ft-base,opus_8k,hall_%,0.0,False
+hallucination,"CR>3.50, len>1.5x",ft-base,phone_call,hall_%,0.0,False
+hallucination,"CR>3.50, len>1.5x",ft-base,white_snr0,hall_%,0.5,False
+hallucination,"CR>3.50, len>1.5x",ft-base,white_snr10,hall_%,0.0,False
+hallucination,"CR>3.50, len>1.5x",ft-base,white_snr20,hall_%,0.0,False
+hallucination,"CR>3.50, len>1.5x",ft-base,white_snr5,hall_%,0.0,False
+hallucination,"CR>3.50, len>1.5x",ft-small,babble_snr0,hall_%,0.5,False
+hallucination,"CR>3.50, len>1.5x",ft-small,babble_snr10,hall_%,0.0,False
+hallucination,"CR>3.50, len>1.5x",ft-small,babble_snr20,hall_%,0.5,False
+hallucination,"CR>3.50, len>1.5x",ft-small,babble_snr5,hall_%,0.5,False
+hallucination,"CR>3.50, len>1.5x",ft-small,clean,hall_%,0.0,False
+hallucination,"CR>3.50, len>1.5x",ft-small,gsm,hall_%,0.0,False
+hallucination,"CR>3.50, len>1.5x",ft-small,mulaw,hall_%,0.0,False
+hallucination,"CR>3.50, len>1.5x",ft-small,nb8k,hall_%,0.0,False
+hallucination,"CR>3.50, len>1.5x",ft-small,opus_16k,hall_%,0.0,False
+hallucination,"CR>3.50, len>1.5x",ft-small,opus_8k,hall_%,0.5,False
+hallucination,"CR>3.50, len>1.5x",ft-small,phone_call,hall_%,0.5,False
+hallucination,"CR>3.50, len>1.5x",ft-small,white_snr0,hall_%,0.5,False
+hallucination,"CR>3.50, len>1.5x",ft-small,white_snr10,hall_%,0.0,False
+hallucination,"CR>3.50, len>1.5x",ft-small,white_snr20,hall_%,0.5,False
+hallucination,"CR>3.50, len>1.5x",ft-small,white_snr5,hall_%,0.5,False
+hallucination,"CR>3.50, len>1.5x",ft-tiny,babble_snr0,hall_%,2.5,False
+hallucination,"CR>3.50, len>1.5x",ft-tiny,babble_snr10,hall_%,0.0,False
+hallucination,"CR>3.50, len>1.5x",ft-tiny,babble_snr20,hall_%,0.0,False
+hallucination,"CR>3.50, len>1.5x",ft-tiny,babble_snr5,hall_%,0.0,False
+hallucination,"CR>3.50, len>1.5x",ft-tiny,clean,hall_%,0.0,False
+hallucination,"CR>3.50, len>1.5x",ft-tiny,gsm,hall_%,0.0,False
+hallucination,"CR>3.50, len>1.5x",ft-tiny,mulaw,hall_%,0.0,False
+hallucination,"CR>3.50, len>1.5x",ft-tiny,nb8k,hall_%,0.0,False
+hallucination,"CR>3.50, len>1.5x",ft-tiny,opus_16k,hall_%,0.0,False
+hallucination,"CR>3.50, len>1.5x",ft-tiny,opus_8k,hall_%,0.5,False
+hallucination,"CR>3.50, len>1.5x",ft-tiny,phone_call,hall_%,0.5,False
+hallucination,"CR>3.50, len>1.5x",ft-tiny,white_snr0,hall_%,4.5,False
+hallucination,"CR>3.50, len>1.5x",ft-tiny,white_snr10,hall_%,0.0,False
+hallucination,"CR>3.50, len>1.5x",ft-tiny,white_snr20,hall_%,0.0,False
+hallucination,"CR>3.50, len>1.5x",ft-tiny,white_snr5,hall_%,0.0,False
+hallucination,"CR>3.50, len>1.5x",zs-base,clean,hall_%,28.0,False
+hallucination,"CR>3.50, len>1.5x",zs-small,clean,hall_%,80.5,False
+hallucination,"CR>3.50, len>1.5x",zs-tiny,clean,hall_%,55.0,False
+hallucination,"CR>3.50, len>2.0x",ft-base,babble_snr0,hall_%,1.0,False
+hallucination,"CR>3.50, len>2.0x",ft-base,babble_snr10,hall_%,0.0,False
+hallucination,"CR>3.50, len>2.0x",ft-base,babble_snr20,hall_%,0.0,False
+hallucination,"CR>3.50, len>2.0x",ft-base,babble_snr5,hall_%,0.0,False
+hallucination,"CR>3.50, len>2.0x",ft-base,clean,hall_%,0.0,False
+hallucination,"CR>3.50, len>2.0x",ft-base,gsm,hall_%,0.0,False
+hallucination,"CR>3.50, len>2.0x",ft-base,mulaw,hall_%,0.0,False
+hallucination,"CR>3.50, len>2.0x",ft-base,nb8k,hall_%,0.0,False
+hallucination,"CR>3.50, len>2.0x",ft-base,opus_16k,hall_%,0.0,False
+hallucination,"CR>3.50, len>2.0x",ft-base,opus_8k,hall_%,0.0,False
+hallucination,"CR>3.50, len>2.0x",ft-base,phone_call,hall_%,0.0,False
+hallucination,"CR>3.50, len>2.0x",ft-base,white_snr0,hall_%,0.5,False
+hallucination,"CR>3.50, len>2.0x",ft-base,white_snr10,hall_%,0.0,False
+hallucination,"CR>3.50, len>2.0x",ft-base,white_snr20,hall_%,0.0,False
+hallucination,"CR>3.50, len>2.0x",ft-base,white_snr5,hall_%,0.0,False
+hallucination,"CR>3.50, len>2.0x",ft-small,babble_snr0,hall_%,0.5,False
+hallucination,"CR>3.50, len>2.0x",ft-small,babble_snr10,hall_%,0.0,False
+hallucination,"CR>3.50, len>2.0x",ft-small,babble_snr20,hall_%,0.0,False
+hallucination,"CR>3.50, len>2.0x",ft-small,babble_snr5,hall_%,0.0,False
+hallucination,"CR>3.50, len>2.0x",ft-small,clean,hall_%,0.0,False
+hallucination,"CR>3.50, len>2.0x",ft-small,gsm,hall_%,0.0,False
+hallucination,"CR>3.50, len>2.0x",ft-small,mulaw,hall_%,0.0,False
+hallucination,"CR>3.50, len>2.0x",ft-small,nb8k,hall_%,0.0,False
+hallucination,"CR>3.50, len>2.0x",ft-small,opus_16k,hall_%,0.0,False
+hallucination,"CR>3.50, len>2.0x",ft-small,opus_8k,hall_%,0.0,False
+hallucination,"CR>3.50, len>2.0x",ft-small,phone_call,hall_%,0.0,False
+hallucination,"CR>3.50, len>2.0x",ft-small,white_snr0,hall_%,0.5,False
+hallucination,"CR>3.50, len>2.0x",ft-small,white_snr10,hall_%,0.0,False
+hallucination,"CR>3.50, len>2.0x",ft-small,white_snr20,hall_%,0.0,False
+hallucination,"CR>3.50, len>2.0x",ft-small,white_snr5,hall_%,0.0,False
+hallucination,"CR>3.50, len>2.0x",ft-tiny,babble_snr0,hall_%,2.0,False
+hallucination,"CR>3.50, len>2.0x",ft-tiny,babble_snr10,hall_%,0.0,False
+hallucination,"CR>3.50, len>2.0x",ft-tiny,babble_snr20,hall_%,0.0,False
+hallucination,"CR>3.50, len>2.0x",ft-tiny,babble_snr5,hall_%,0.0,False
+hallucination,"CR>3.50, len>2.0x",ft-tiny,clean,hall_%,0.0,False
+hallucination,"CR>3.50, len>2.0x",ft-tiny,gsm,hall_%,0.0,False
+hallucination,"CR>3.50, len>2.0x",ft-tiny,mulaw,hall_%,0.0,False
+hallucination,"CR>3.50, len>2.0x",ft-tiny,nb8k,hall_%,0.0,False
+hallucination,"CR>3.50, len>2.0x",ft-tiny,opus_16k,hall_%,0.0,False
+hallucination,"CR>3.50, len>2.0x",ft-tiny,opus_8k,hall_%,0.0,False
+hallucination,"CR>3.50, len>2.0x",ft-tiny,phone_call,hall_%,0.5,False
+hallucination,"CR>3.50, len>2.0x",ft-tiny,white_snr0,hall_%,3.5,False
+hallucination,"CR>3.50, len>2.0x",ft-tiny,white_snr10,hall_%,0.0,False
+hallucination,"CR>3.50, len>2.0x",ft-tiny,white_snr20,hall_%,0.0,False
+hallucination,"CR>3.50, len>2.0x",ft-tiny,white_snr5,hall_%,0.0,False
+hallucination,"CR>3.50, len>2.0x",zs-base,clean,hall_%,22.0,False
+hallucination,"CR>3.50, len>2.0x",zs-small,clean,hall_%,80.0,False
+hallucination,"CR>3.50, len>2.0x",zs-tiny,clean,hall_%,47.0,False
+hallucination,"CR>3.50, len>3.0x",ft-base,babble_snr0,hall_%,1.0,False
+hallucination,"CR>3.50, len>3.0x",ft-base,babble_snr10,hall_%,0.0,False
+hallucination,"CR>3.50, len>3.0x",ft-base,babble_snr20,hall_%,0.0,False
+hallucination,"CR>3.50, len>3.0x",ft-base,babble_snr5,hall_%,0.0,False
+hallucination,"CR>3.50, len>3.0x",ft-base,clean,hall_%,0.0,False
+hallucination,"CR>3.50, len>3.0x",ft-base,gsm,hall_%,0.0,False
+hallucination,"CR>3.50, len>3.0x",ft-base,mulaw,hall_%,0.0,False
+hallucination,"CR>3.50, len>3.0x",ft-base,nb8k,hall_%,0.0,False
+hallucination,"CR>3.50, len>3.0x",ft-base,opus_16k,hall_%,0.0,False
+hallucination,"CR>3.50, len>3.0x",ft-base,opus_8k,hall_%,0.0,False
+hallucination,"CR>3.50, len>3.0x",ft-base,phone_call,hall_%,0.0,False
+hallucination,"CR>3.50, len>3.0x",ft-base,white_snr0,hall_%,0.5,False
+hallucination,"CR>3.50, len>3.0x",ft-base,white_snr10,hall_%,0.0,False
+hallucination,"CR>3.50, len>3.0x",ft-base,white_snr20,hall_%,0.0,False
+hallucination,"CR>3.50, len>3.0x",ft-base,white_snr5,hall_%,0.0,False
+hallucination,"CR>3.50, len>3.0x",ft-small,babble_snr0,hall_%,0.5,False
+hallucination,"CR>3.50, len>3.0x",ft-small,babble_snr10,hall_%,0.0,False
+hallucination,"CR>3.50, len>3.0x",ft-small,babble_snr20,hall_%,0.0,False
+hallucination,"CR>3.50, len>3.0x",ft-small,babble_snr5,hall_%,0.0,False
+hallucination,"CR>3.50, len>3.0x",ft-small,clean,hall_%,0.0,False
+hallucination,"CR>3.50, len>3.0x",ft-small,gsm,hall_%,0.0,False
+hallucination,"CR>3.50, len>3.0x",ft-small,mulaw,hall_%,0.0,False
+hallucination,"CR>3.50, len>3.0x",ft-small,nb8k,hall_%,0.0,False
+hallucination,"CR>3.50, len>3.0x",ft-small,opus_16k,hall_%,0.0,False
+hallucination,"CR>3.50, len>3.0x",ft-small,opus_8k,hall_%,0.0,False
+hallucination,"CR>3.50, len>3.0x",ft-small,phone_call,hall_%,0.0,False
+hallucination,"CR>3.50, len>3.0x",ft-small,white_snr0,hall_%,0.5,False
+hallucination,"CR>3.50, len>3.0x",ft-small,white_snr10,hall_%,0.0,False
+hallucination,"CR>3.50, len>3.0x",ft-small,white_snr20,hall_%,0.0,False
+hallucination,"CR>3.50, len>3.0x",ft-small,white_snr5,hall_%,0.0,False
+hallucination,"CR>3.50, len>3.0x",ft-tiny,babble_snr0,hall_%,2.0,False
+hallucination,"CR>3.50, len>3.0x",ft-tiny,babble_snr10,hall_%,0.0,False
+hallucination,"CR>3.50, len>3.0x",ft-tiny,babble_snr20,hall_%,0.0,False
+hallucination,"CR>3.50, len>3.0x",ft-tiny,babble_snr5,hall_%,0.0,False
+hallucination,"CR>3.50, len>3.0x",ft-tiny,clean,hall_%,0.0,False
+hallucination,"CR>3.50, len>3.0x",ft-tiny,gsm,hall_%,0.0,False
+hallucination,"CR>3.50, len>3.0x",ft-tiny,mulaw,hall_%,0.0,False
+hallucination,"CR>3.50, len>3.0x",ft-tiny,nb8k,hall_%,0.0,False
+hallucination,"CR>3.50, len>3.0x",ft-tiny,opus_16k,hall_%,0.0,False
+hallucination,"CR>3.50, len>3.0x",ft-tiny,opus_8k,hall_%,0.0,False
+hallucination,"CR>3.50, len>3.0x",ft-tiny,phone_call,hall_%,0.5,False
+hallucination,"CR>3.50, len>3.0x",ft-tiny,white_snr0,hall_%,3.5,False
+hallucination,"CR>3.50, len>3.0x",ft-tiny,white_snr10,hall_%,0.0,False
+hallucination,"CR>3.50, len>3.0x",ft-tiny,white_snr20,hall_%,0.0,False
+hallucination,"CR>3.50, len>3.0x",ft-tiny,white_snr5,hall_%,0.0,False
+hallucination,"CR>3.50, len>3.0x",zs-base,clean,hall_%,22.0,False
+hallucination,"CR>3.50, len>3.0x",zs-small,clean,hall_%,80.0,False
+hallucination,"CR>3.50, len>3.0x",zs-tiny,clean,hall_%,47.0,False
+ece_bins,10 equal-width,ft-base,babble_snr0,ECE,0.04952,False
+ece_bins,10 equal-width,ft-base,babble_snr0,ECE_T,0.06155,False
+ece_bins,10 equal-width,ft-base,babble_snr0,ECE_T - ECE,0.01203,False
+ece_bins,15 equal-width,ft-base,babble_snr0,ECE,0.05008,True
+ece_bins,15 equal-width,ft-base,babble_snr0,ECE_T,0.06289,True
+ece_bins,15 equal-width,ft-base,babble_snr0,ECE_T - ECE,0.01281,True
+ece_bins,20 equal-width,ft-base,babble_snr0,ECE,0.04952,False
+ece_bins,20 equal-width,ft-base,babble_snr0,ECE_T,0.06257,False
+ece_bins,20 equal-width,ft-base,babble_snr0,ECE_T - ECE,0.01305,False
+ece_bins,15 equal-mass,ft-base,babble_snr0,ECE,0.05109,False
+ece_bins,15 equal-mass,ft-base,babble_snr0,ECE_T,0.06266,False
+ece_bins,15 equal-mass,ft-base,babble_snr0,ECE_T - ECE,0.01157,False
+ece_bins,10 equal-width,ft-base,babble_snr10,ECE,0.09789,False
+ece_bins,10 equal-width,ft-base,babble_snr10,ECE_T,0.05243,False
+ece_bins,10 equal-width,ft-base,babble_snr10,ECE_T - ECE,-0.04546,False
+ece_bins,15 equal-width,ft-base,babble_snr10,ECE,0.09789,True
+ece_bins,15 equal-width,ft-base,babble_snr10,ECE_T,0.05472,True
+ece_bins,15 equal-width,ft-base,babble_snr10,ECE_T - ECE,-0.04317,True
+ece_bins,20 equal-width,ft-base,babble_snr10,ECE,0.09789,False
+ece_bins,20 equal-width,ft-base,babble_snr10,ECE_T,0.05509,False
+ece_bins,20 equal-width,ft-base,babble_snr10,ECE_T - ECE,-0.0428,False
+ece_bins,15 equal-mass,ft-base,babble_snr10,ECE,0.09789,False
+ece_bins,15 equal-mass,ft-base,babble_snr10,ECE_T,0.05372,False
+ece_bins,15 equal-mass,ft-base,babble_snr10,ECE_T - ECE,-0.04417,False
+ece_bins,10 equal-width,ft-base,babble_snr20,ECE,0.09598,False
+ece_bins,10 equal-width,ft-base,babble_snr20,ECE_T,0.0596,False
+ece_bins,10 equal-width,ft-base,babble_snr20,ECE_T - ECE,-0.03638,False
+ece_bins,15 equal-width,ft-base,babble_snr20,ECE,0.09598,True
+ece_bins,15 equal-width,ft-base,babble_snr20,ECE_T,0.06109,True
+ece_bins,15 equal-width,ft-base,babble_snr20,ECE_T - ECE,-0.03489,True
+ece_bins,20 equal-width,ft-base,babble_snr20,ECE,0.0976,False
+ece_bins,20 equal-width,ft-base,babble_snr20,ECE_T,0.061,False
+ece_bins,20 equal-width,ft-base,babble_snr20,ECE_T - ECE,-0.0366,False
+ece_bins,15 equal-mass,ft-base,babble_snr20,ECE,0.09598,False
+ece_bins,15 equal-mass,ft-base,babble_snr20,ECE_T,0.06068,False
+ece_bins,15 equal-mass,ft-base,babble_snr20,ECE_T - ECE,-0.03529,False
+ece_bins,10 equal-width,ft-base,babble_snr5,ECE,0.08603,False
+ece_bins,10 equal-width,ft-base,babble_snr5,ECE_T,0.05424,False
+ece_bins,10 equal-width,ft-base,babble_snr5,ECE_T - ECE,-0.03179,False
+ece_bins,15 equal-width,ft-base,babble_snr5,ECE,0.08603,True
+ece_bins,15 equal-width,ft-base,babble_snr5,ECE_T,0.05424,True
+ece_bins,15 equal-width,ft-base,babble_snr5,ECE_T - ECE,-0.03179,True
+ece_bins,20 equal-width,ft-base,babble_snr5,ECE,0.08603,False
+ece_bins,20 equal-width,ft-base,babble_snr5,ECE_T,0.05434,False
+ece_bins,20 equal-width,ft-base,babble_snr5,ECE_T - ECE,-0.03169,False
+ece_bins,15 equal-mass,ft-base,babble_snr5,ECE,0.08603,False
+ece_bins,15 equal-mass,ft-base,babble_snr5,ECE_T,0.05291,False
+ece_bins,15 equal-mass,ft-base,babble_snr5,ECE_T - ECE,-0.03312,False
+ece_bins,10 equal-width,ft-base,clean,ECE,0.09066,False
+ece_bins,10 equal-width,ft-base,clean,ECE_T,0.05183,False
+ece_bins,10 equal-width,ft-base,clean,ECE_T - ECE,-0.03884,False
+ece_bins,15 equal-width,ft-base,clean,ECE,0.09201,True
+ece_bins,15 equal-width,ft-base,clean,ECE_T,0.05267,True
+ece_bins,15 equal-width,ft-base,clean,ECE_T - ECE,-0.03934,True
+ece_bins,20 equal-width,ft-base,clean,ECE,0.09291,False
+ece_bins,20 equal-width,ft-base,clean,ECE_T,0.05262,False
+ece_bins,20 equal-width,ft-base,clean,ECE_T - ECE,-0.04028,False
+ece_bins,15 equal-mass,ft-base,clean,ECE,0.09,False
+ece_bins,15 equal-mass,ft-base,clean,ECE_T,0.05321,False
+ece_bins,15 equal-mass,ft-base,clean,ECE_T - ECE,-0.03679,False
+ece_bins,10 equal-width,ft-base,gsm,ECE,0.09081,False
+ece_bins,10 equal-width,ft-base,gsm,ECE_T,0.0596,False
+ece_bins,10 equal-width,ft-base,gsm,ECE_T - ECE,-0.03121,False
+ece_bins,15 equal-width,ft-base,gsm,ECE,0.09081,True
+ece_bins,15 equal-width,ft-base,gsm,ECE_T,0.05887,True
+ece_bins,15 equal-width,ft-base,gsm,ECE_T - ECE,-0.03194,True
+ece_bins,20 equal-width,ft-base,gsm,ECE,0.09151,False
+ece_bins,20 equal-width,ft-base,gsm,ECE_T,0.06016,False
+ece_bins,20 equal-width,ft-base,gsm,ECE_T - ECE,-0.03135,False
+ece_bins,15 equal-mass,ft-base,gsm,ECE,0.09081,False
+ece_bins,15 equal-mass,ft-base,gsm,ECE_T,0.05919,False
+ece_bins,15 equal-mass,ft-base,gsm,ECE_T - ECE,-0.03162,False
+ece_bins,10 equal-width,ft-base,mulaw,ECE,0.09276,False
+ece_bins,10 equal-width,ft-base,mulaw,ECE_T,0.04685,False
+ece_bins,10 equal-width,ft-base,mulaw,ECE_T - ECE,-0.04591,False
+ece_bins,15 equal-width,ft-base,mulaw,ECE,0.09276,True
+ece_bins,15 equal-width,ft-base,mulaw,ECE_T,0.05125,True
+ece_bins,15 equal-width,ft-base,mulaw,ECE_T - ECE,-0.04152,True
+ece_bins,20 equal-width,ft-base,mulaw,ECE,0.09276,False
+ece_bins,20 equal-width,ft-base,mulaw,ECE_T,0.05431,False
+ece_bins,20 equal-width,ft-base,mulaw,ECE_T - ECE,-0.03846,False
+ece_bins,15 equal-mass,ft-base,mulaw,ECE,0.09276,False
+ece_bins,15 equal-mass,ft-base,mulaw,ECE_T,0.05103,False
+ece_bins,15 equal-mass,ft-base,mulaw,ECE_T - ECE,-0.04174,False
+ece_bins,10 equal-width,ft-base,nb8k,ECE,0.08654,False
+ece_bins,10 equal-width,ft-base,nb8k,ECE_T,0.05823,False
+ece_bins,10 equal-width,ft-base,nb8k,ECE_T - ECE,-0.02831,False
+ece_bins,15 equal-width,ft-base,nb8k,ECE,0.08654,True
+ece_bins,15 equal-width,ft-base,nb8k,ECE_T,0.05739,True
+ece_bins,15 equal-width,ft-base,nb8k,ECE_T - ECE,-0.02915,True
+ece_bins,20 equal-width,ft-base,nb8k,ECE,0.08654,False
+ece_bins,20 equal-width,ft-base,nb8k,ECE_T,0.05869,False
+ece_bins,20 equal-width,ft-base,nb8k,ECE_T - ECE,-0.02785,False
+ece_bins,15 equal-mass,ft-base,nb8k,ECE,0.08654,False
+ece_bins,15 equal-mass,ft-base,nb8k,ECE_T,0.05834,False
+ece_bins,15 equal-mass,ft-base,nb8k,ECE_T - ECE,-0.02819,False
+ece_bins,10 equal-width,ft-base,opus_16k,ECE,0.09553,False
+ece_bins,10 equal-width,ft-base,opus_16k,ECE_T,0.05179,False
+ece_bins,10 equal-width,ft-base,opus_16k,ECE_T - ECE,-0.04374,False
+ece_bins,15 equal-width,ft-base,opus_16k,ECE,0.09661,True
+ece_bins,15 equal-width,ft-base,opus_16k,ECE_T,0.05272,True
+ece_bins,15 equal-width,ft-base,opus_16k,ECE_T - ECE,-0.0439,True
+ece_bins,20 equal-width,ft-base,opus_16k,ECE,0.09644,False
+ece_bins,20 equal-width,ft-base,opus_16k,ECE_T,0.05273,False
+ece_bins,20 equal-width,ft-base,opus_16k,ECE_T - ECE,-0.0437,False
+ece_bins,15 equal-mass,ft-base,opus_16k,ECE,0.09303,False
+ece_bins,15 equal-mass,ft-base,opus_16k,ECE_T,0.05061,False
+ece_bins,15 equal-mass,ft-base,opus_16k,ECE_T - ECE,-0.04242,False
+ece_bins,10 equal-width,ft-base,opus_8k,ECE,0.08851,False
+ece_bins,10 equal-width,ft-base,opus_8k,ECE_T,0.06493,False
+ece_bins,10 equal-width,ft-base,opus_8k,ECE_T - ECE,-0.02358,False
+ece_bins,15 equal-width,ft-base,opus_8k,ECE,0.09089,True
+ece_bins,15 equal-width,ft-base,opus_8k,ECE_T,0.06909,True
+ece_bins,15 equal-width,ft-base,opus_8k,ECE_T - ECE,-0.0218,True
+ece_bins,20 equal-width,ft-base,opus_8k,ECE,0.09055,False
+ece_bins,20 equal-width,ft-base,opus_8k,ECE_T,0.06744,False
+ece_bins,20 equal-width,ft-base,opus_8k,ECE_T - ECE,-0.02311,False
+ece_bins,15 equal-mass,ft-base,opus_8k,ECE,0.08851,False
+ece_bins,15 equal-mass,ft-base,opus_8k,ECE_T,0.0686,False
+ece_bins,15 equal-mass,ft-base,opus_8k,ECE_T - ECE,-0.01991,False
+ece_bins,10 equal-width,ft-base,phone_call,ECE,0.08343,False
+ece_bins,10 equal-width,ft-base,phone_call,ECE_T,0.06601,False
+ece_bins,10 equal-width,ft-base,phone_call,ECE_T - ECE,-0.01742,False
+ece_bins,15 equal-width,ft-base,phone_call,ECE,0.08343,True
+ece_bins,15 equal-width,ft-base,phone_call,ECE_T,0.06633,True
+ece_bins,15 equal-width,ft-base,phone_call,ECE_T - ECE,-0.01709,True
+ece_bins,20 equal-width,ft-base,phone_call,ECE,0.08343,False
+ece_bins,20 equal-width,ft-base,phone_call,ECE_T,0.06606,False
+ece_bins,20 equal-width,ft-base,phone_call,ECE_T - ECE,-0.01737,False
+ece_bins,15 equal-mass,ft-base,phone_call,ECE,0.08343,False
+ece_bins,15 equal-mass,ft-base,phone_call,ECE_T,0.06646,False
+ece_bins,15 equal-mass,ft-base,phone_call,ECE_T - ECE,-0.01697,False
+ece_bins,10 equal-width,ft-base,white_snr0,ECE,0.07394,False
+ece_bins,10 equal-width,ft-base,white_snr0,ECE_T,0.05445,False
+ece_bins,10 equal-width,ft-base,white_snr0,ECE_T - ECE,-0.01949,False
+ece_bins,15 equal-width,ft-base,white_snr0,ECE,0.07394,True
+ece_bins,15 equal-width,ft-base,white_snr0,ECE_T,0.05445,True
+ece_bins,15 equal-width,ft-base,white_snr0,ECE_T - ECE,-0.01949,True
+ece_bins,20 equal-width,ft-base,white_snr0,ECE,0.07462,False
+ece_bins,20 equal-width,ft-base,white_snr0,ECE_T,0.05445,False
+ece_bins,20 equal-width,ft-base,white_snr0,ECE_T - ECE,-0.02017,False
+ece_bins,15 equal-mass,ft-base,white_snr0,ECE,0.07394,False
+ece_bins,15 equal-mass,ft-base,white_snr0,ECE_T,0.0516,False
+ece_bins,15 equal-mass,ft-base,white_snr0,ECE_T - ECE,-0.02234,False
+ece_bins,10 equal-width,ft-base,white_snr10,ECE,0.10313,False
+ece_bins,10 equal-width,ft-base,white_snr10,ECE_T,0.05925,False
+ece_bins,10 equal-width,ft-base,white_snr10,ECE_T - ECE,-0.04388,False
+ece_bins,15 equal-width,ft-base,white_snr10,ECE,0.10313,True
+ece_bins,15 equal-width,ft-base,white_snr10,ECE_T,0.06217,True
+ece_bins,15 equal-width,ft-base,white_snr10,ECE_T - ECE,-0.04096,True
+ece_bins,20 equal-width,ft-base,white_snr10,ECE,0.10313,False
+ece_bins,20 equal-width,ft-base,white_snr10,ECE_T,0.06358,False
+ece_bins,20 equal-width,ft-base,white_snr10,ECE_T - ECE,-0.03956,False
+ece_bins,15 equal-mass,ft-base,white_snr10,ECE,0.10313,False
+ece_bins,15 equal-mass,ft-base,white_snr10,ECE_T,0.06004,False
+ece_bins,15 equal-mass,ft-base,white_snr10,ECE_T - ECE,-0.04309,False
+ece_bins,10 equal-width,ft-base,white_snr20,ECE,0.10364,False
+ece_bins,10 equal-width,ft-base,white_snr20,ECE_T,0.05955,False
+ece_bins,10 equal-width,ft-base,white_snr20,ECE_T - ECE,-0.04409,False
+ece_bins,15 equal-width,ft-base,white_snr20,ECE,0.10365,True
+ece_bins,15 equal-width,ft-base,white_snr20,ECE_T,0.0601,True
+ece_bins,15 equal-width,ft-base,white_snr20,ECE_T - ECE,-0.04355,True
+ece_bins,20 equal-width,ft-base,white_snr20,ECE,0.10418,False
+ece_bins,20 equal-width,ft-base,white_snr20,ECE_T,0.06455,False
+ece_bins,20 equal-width,ft-base,white_snr20,ECE_T - ECE,-0.03963,False
+ece_bins,15 equal-mass,ft-base,white_snr20,ECE,0.10362,False
+ece_bins,15 equal-mass,ft-base,white_snr20,ECE_T,0.06094,False
+ece_bins,15 equal-mass,ft-base,white_snr20,ECE_T - ECE,-0.04268,False
+ece_bins,10 equal-width,ft-base,white_snr5,ECE,0.09206,False
+ece_bins,10 equal-width,ft-base,white_snr5,ECE_T,0.0554,False
+ece_bins,10 equal-width,ft-base,white_snr5,ECE_T - ECE,-0.03666,False
+ece_bins,15 equal-width,ft-base,white_snr5,ECE,0.09206,True
+ece_bins,15 equal-width,ft-base,white_snr5,ECE_T,0.0577,True
+ece_bins,15 equal-width,ft-base,white_snr5,ECE_T - ECE,-0.03436,True
+ece_bins,20 equal-width,ft-base,white_snr5,ECE,0.09206,False
+ece_bins,20 equal-width,ft-base,white_snr5,ECE_T,0.05678,False
+ece_bins,20 equal-width,ft-base,white_snr5,ECE_T - ECE,-0.03528,False
+ece_bins,15 equal-mass,ft-base,white_snr5,ECE,0.09206,False
+ece_bins,15 equal-mass,ft-base,white_snr5,ECE_T,0.05899,False
+ece_bins,15 equal-mass,ft-base,white_snr5,ECE_T - ECE,-0.03308,False
+ece_bins,10 equal-width,ft-small,babble_snr0,ECE,0.05521,False
+ece_bins,10 equal-width,ft-small,babble_snr0,ECE_T,0.07225,False
+ece_bins,10 equal-width,ft-small,babble_snr0,ECE_T - ECE,0.01703,False
+ece_bins,15 equal-width,ft-small,babble_snr0,ECE,0.05738,True
+ece_bins,15 equal-width,ft-small,babble_snr0,ECE_T,0.07225,True
+ece_bins,15 equal-width,ft-small,babble_snr0,ECE_T - ECE,0.01486,True
+ece_bins,20 equal-width,ft-small,babble_snr0,ECE,0.05749,False
+ece_bins,20 equal-width,ft-small,babble_snr0,ECE_T,0.07225,False
+ece_bins,20 equal-width,ft-small,babble_snr0,ECE_T - ECE,0.01476,False
+ece_bins,15 equal-mass,ft-small,babble_snr0,ECE,0.05562,False
+ece_bins,15 equal-mass,ft-small,babble_snr0,ECE_T,0.07407,False
+ece_bins,15 equal-mass,ft-small,babble_snr0,ECE_T - ECE,0.01846,False
+ece_bins,10 equal-width,ft-small,babble_snr10,ECE,0.08304,False
+ece_bins,10 equal-width,ft-small,babble_snr10,ECE_T,0.04869,False
+ece_bins,10 equal-width,ft-small,babble_snr10,ECE_T - ECE,-0.03436,False
+ece_bins,15 equal-width,ft-small,babble_snr10,ECE,0.08304,True
+ece_bins,15 equal-width,ft-small,babble_snr10,ECE_T,0.04813,True
+ece_bins,15 equal-width,ft-small,babble_snr10,ECE_T - ECE,-0.03492,True
+ece_bins,20 equal-width,ft-small,babble_snr10,ECE,0.08304,False
+ece_bins,20 equal-width,ft-small,babble_snr10,ECE_T,0.0497,False
+ece_bins,20 equal-width,ft-small,babble_snr10,ECE_T - ECE,-0.03334,False
+ece_bins,15 equal-mass,ft-small,babble_snr10,ECE,0.08304,False
+ece_bins,15 equal-mass,ft-small,babble_snr10,ECE_T,0.04508,False
+ece_bins,15 equal-mass,ft-small,babble_snr10,ECE_T - ECE,-0.03797,False
+ece_bins,10 equal-width,ft-small,babble_snr20,ECE,0.0791,False
+ece_bins,10 equal-width,ft-small,babble_snr20,ECE_T,0.04627,False
+ece_bins,10 equal-width,ft-small,babble_snr20,ECE_T - ECE,-0.03283,False
+ece_bins,15 equal-width,ft-small,babble_snr20,ECE,0.07911,True
+ece_bins,15 equal-width,ft-small,babble_snr20,ECE_T,0.04446,True
+ece_bins,15 equal-width,ft-small,babble_snr20,ECE_T - ECE,-0.03465,True
+ece_bins,20 equal-width,ft-small,babble_snr20,ECE,0.07984,False
+ece_bins,20 equal-width,ft-small,babble_snr20,ECE_T,0.04691,False
+ece_bins,20 equal-width,ft-small,babble_snr20,ECE_T - ECE,-0.03293,False
+ece_bins,15 equal-mass,ft-small,babble_snr20,ECE,0.0791,False
+ece_bins,15 equal-mass,ft-small,babble_snr20,ECE_T,0.04529,False
+ece_bins,15 equal-mass,ft-small,babble_snr20,ECE_T - ECE,-0.03381,False
+ece_bins,10 equal-width,ft-small,babble_snr5,ECE,0.08009,False
+ece_bins,10 equal-width,ft-small,babble_snr5,ECE_T,0.05988,False
+ece_bins,10 equal-width,ft-small,babble_snr5,ECE_T - ECE,-0.02021,False
+ece_bins,15 equal-width,ft-small,babble_snr5,ECE,0.08009,True
+ece_bins,15 equal-width,ft-small,babble_snr5,ECE_T,0.0632,True
+ece_bins,15 equal-width,ft-small,babble_snr5,ECE_T - ECE,-0.01689,True
+ece_bins,20 equal-width,ft-small,babble_snr5,ECE,0.08009,False
+ece_bins,20 equal-width,ft-small,babble_snr5,ECE_T,0.0626,False
+ece_bins,20 equal-width,ft-small,babble_snr5,ECE_T - ECE,-0.01749,False
+ece_bins,15 equal-mass,ft-small,babble_snr5,ECE,0.08009,False
+ece_bins,15 equal-mass,ft-small,babble_snr5,ECE_T,0.06228,False
+ece_bins,15 equal-mass,ft-small,babble_snr5,ECE_T - ECE,-0.01781,False
+ece_bins,10 equal-width,ft-small,clean,ECE,0.08368,False
+ece_bins,10 equal-width,ft-small,clean,ECE_T,0.04144,False
+ece_bins,10 equal-width,ft-small,clean,ECE_T - ECE,-0.04225,False
+ece_bins,15 equal-width,ft-small,clean,ECE,0.08384,True
+ece_bins,15 equal-width,ft-small,clean,ECE_T,0.04296,True
+ece_bins,15 equal-width,ft-small,clean,ECE_T - ECE,-0.04088,True
+ece_bins,20 equal-width,ft-small,clean,ECE,0.084,False
+ece_bins,20 equal-width,ft-small,clean,ECE_T,0.04236,False
+ece_bins,20 equal-width,ft-small,clean,ECE_T - ECE,-0.04164,False
+ece_bins,15 equal-mass,ft-small,clean,ECE,0.08365,False
+ece_bins,15 equal-mass,ft-small,clean,ECE_T,0.03809,False
+ece_bins,15 equal-mass,ft-small,clean,ECE_T - ECE,-0.04557,False
+ece_bins,10 equal-width,ft-small,gsm,ECE,0.09284,False
+ece_bins,10 equal-width,ft-small,gsm,ECE_T,0.03906,False
+ece_bins,10 equal-width,ft-small,gsm,ECE_T - ECE,-0.05377,False
+ece_bins,15 equal-width,ft-small,gsm,ECE,0.09284,True
+ece_bins,15 equal-width,ft-small,gsm,ECE_T,0.0407,True
+ece_bins,15 equal-width,ft-small,gsm,ECE_T - ECE,-0.05213,True
+ece_bins,20 equal-width,ft-small,gsm,ECE,0.09284,False
+ece_bins,20 equal-width,ft-small,gsm,ECE_T,0.04533,False
+ece_bins,20 equal-width,ft-small,gsm,ECE_T - ECE,-0.04751,False
+ece_bins,15 equal-mass,ft-small,gsm,ECE,0.09284,False
+ece_bins,15 equal-mass,ft-small,gsm,ECE_T,0.03808,False
+ece_bins,15 equal-mass,ft-small,gsm,ECE_T - ECE,-0.05476,False
+ece_bins,10 equal-width,ft-small,mulaw,ECE,0.0917,False
+ece_bins,10 equal-width,ft-small,mulaw,ECE_T,0.03128,False
+ece_bins,10 equal-width,ft-small,mulaw,ECE_T - ECE,-0.06042,False
+ece_bins,15 equal-width,ft-small,mulaw,ECE,0.0917,True
+ece_bins,15 equal-width,ft-small,mulaw,ECE_T,0.03525,True
+ece_bins,15 equal-width,ft-small,mulaw,ECE_T - ECE,-0.05645,True
+ece_bins,20 equal-width,ft-small,mulaw,ECE,0.09266,False
+ece_bins,20 equal-width,ft-small,mulaw,ECE_T,0.03557,False
+ece_bins,20 equal-width,ft-small,mulaw,ECE_T - ECE,-0.05709,False
+ece_bins,15 equal-mass,ft-small,mulaw,ECE,0.0917,False
+ece_bins,15 equal-mass,ft-small,mulaw,ECE_T,0.03535,False
+ece_bins,15 equal-mass,ft-small,mulaw,ECE_T - ECE,-0.05635,False
+ece_bins,10 equal-width,ft-small,nb8k,ECE,0.08455,False
+ece_bins,10 equal-width,ft-small,nb8k,ECE_T,0.03793,False
+ece_bins,10 equal-width,ft-small,nb8k,ECE_T - ECE,-0.04662,False
+ece_bins,15 equal-width,ft-small,nb8k,ECE,0.08455,True
+ece_bins,15 equal-width,ft-small,nb8k,ECE_T,0.03544,True
+ece_bins,15 equal-width,ft-small,nb8k,ECE_T - ECE,-0.04911,True
+ece_bins,20 equal-width,ft-small,nb8k,ECE,0.08547,False
+ece_bins,20 equal-width,ft-small,nb8k,ECE_T,0.04116,False
+ece_bins,20 equal-width,ft-small,nb8k,ECE_T - ECE,-0.04431,False
+ece_bins,15 equal-mass,ft-small,nb8k,ECE,0.08455,False
+ece_bins,15 equal-mass,ft-small,nb8k,ECE_T,0.03576,False
+ece_bins,15 equal-mass,ft-small,nb8k,ECE_T - ECE,-0.04879,False
+ece_bins,10 equal-width,ft-small,opus_16k,ECE,0.09004,False
+ece_bins,10 equal-width,ft-small,opus_16k,ECE_T,0.03826,False
+ece_bins,10 equal-width,ft-small,opus_16k,ECE_T - ECE,-0.05178,False
+ece_bins,15 equal-width,ft-small,opus_16k,ECE,0.09045,True
+ece_bins,15 equal-width,ft-small,opus_16k,ECE_T,0.04546,True
+ece_bins,15 equal-width,ft-small,opus_16k,ECE_T - ECE,-0.04499,True
+ece_bins,20 equal-width,ft-small,opus_16k,ECE,0.09041,False
+ece_bins,20 equal-width,ft-small,opus_16k,ECE_T,0.04947,False
+ece_bins,20 equal-width,ft-small,opus_16k,ECE_T - ECE,-0.04094,False
+ece_bins,15 equal-mass,ft-small,opus_16k,ECE,0.09004,False
+ece_bins,15 equal-mass,ft-small,opus_16k,ECE_T,0.04258,False
+ece_bins,15 equal-mass,ft-small,opus_16k,ECE_T - ECE,-0.04746,False
+ece_bins,10 equal-width,ft-small,opus_8k,ECE,0.10084,False
+ece_bins,10 equal-width,ft-small,opus_8k,ECE_T,0.03666,False
+ece_bins,10 equal-width,ft-small,opus_8k,ECE_T - ECE,-0.06417,False
+ece_bins,15 equal-width,ft-small,opus_8k,ECE,0.10084,True
+ece_bins,15 equal-width,ft-small,opus_8k,ECE_T,0.04541,True
+ece_bins,15 equal-width,ft-small,opus_8k,ECE_T - ECE,-0.05543,True
+ece_bins,20 equal-width,ft-small,opus_8k,ECE,0.10084,False
+ece_bins,20 equal-width,ft-small,opus_8k,ECE_T,0.0445,False
+ece_bins,20 equal-width,ft-small,opus_8k,ECE_T - ECE,-0.05634,False
+ece_bins,15 equal-mass,ft-small,opus_8k,ECE,0.10084,False
+ece_bins,15 equal-mass,ft-small,opus_8k,ECE_T,0.03991,False
+ece_bins,15 equal-mass,ft-small,opus_8k,ECE_T - ECE,-0.06093,False
+ece_bins,10 equal-width,ft-small,phone_call,ECE,0.08143,False
+ece_bins,10 equal-width,ft-small,phone_call,ECE_T,0.05389,False
+ece_bins,10 equal-width,ft-small,phone_call,ECE_T - ECE,-0.02754,False
+ece_bins,15 equal-width,ft-small,phone_call,ECE,0.08282,True
+ece_bins,15 equal-width,ft-small,phone_call,ECE_T,0.05542,True
+ece_bins,15 equal-width,ft-small,phone_call,ECE_T - ECE,-0.0274,True
+ece_bins,20 equal-width,ft-small,phone_call,ECE,0.08305,False
+ece_bins,20 equal-width,ft-small,phone_call,ECE_T,0.05828,False
+ece_bins,20 equal-width,ft-small,phone_call,ECE_T - ECE,-0.02477,False
+ece_bins,15 equal-mass,ft-small,phone_call,ECE,0.08143,False
+ece_bins,15 equal-mass,ft-small,phone_call,ECE_T,0.05612,False
+ece_bins,15 equal-mass,ft-small,phone_call,ECE_T - ECE,-0.02531,False
+ece_bins,10 equal-width,ft-small,white_snr0,ECE,0.10257,False
+ece_bins,10 equal-width,ft-small,white_snr0,ECE_T,0.0357,False
+ece_bins,10 equal-width,ft-small,white_snr0,ECE_T - ECE,-0.06687,False
+ece_bins,15 equal-width,ft-small,white_snr0,ECE,0.10257,True
+ece_bins,15 equal-width,ft-small,white_snr0,ECE_T,0.03628,True
+ece_bins,15 equal-width,ft-small,white_snr0,ECE_T - ECE,-0.06628,True
+ece_bins,20 equal-width,ft-small,white_snr0,ECE,0.10257,False
+ece_bins,20 equal-width,ft-small,white_snr0,ECE_T,0.03661,False
+ece_bins,20 equal-width,ft-small,white_snr0,ECE_T - ECE,-0.06596,False
+ece_bins,15 equal-mass,ft-small,white_snr0,ECE,0.10257,False
+ece_bins,15 equal-mass,ft-small,white_snr0,ECE_T,0.03666,False
+ece_bins,15 equal-mass,ft-small,white_snr0,ECE_T - ECE,-0.06591,False
+ece_bins,10 equal-width,ft-small,white_snr10,ECE,0.09299,False
+ece_bins,10 equal-width,ft-small,white_snr10,ECE_T,0.02912,False
+ece_bins,10 equal-width,ft-small,white_snr10,ECE_T - ECE,-0.06387,False
+ece_bins,15 equal-width,ft-small,white_snr10,ECE,0.09299,True
+ece_bins,15 equal-width,ft-small,white_snr10,ECE_T,0.0322,True
+ece_bins,15 equal-width,ft-small,white_snr10,ECE_T - ECE,-0.06079,True
+ece_bins,20 equal-width,ft-small,white_snr10,ECE,0.09329,False
+ece_bins,20 equal-width,ft-small,white_snr10,ECE_T,0.03435,False
+ece_bins,20 equal-width,ft-small,white_snr10,ECE_T - ECE,-0.05894,False
+ece_bins,15 equal-mass,ft-small,white_snr10,ECE,0.09299,False
+ece_bins,15 equal-mass,ft-small,white_snr10,ECE_T,0.03572,False
+ece_bins,15 equal-mass,ft-small,white_snr10,ECE_T - ECE,-0.05726,False
+ece_bins,10 equal-width,ft-small,white_snr20,ECE,0.0816,False
+ece_bins,10 equal-width,ft-small,white_snr20,ECE_T,0.04208,False
+ece_bins,10 equal-width,ft-small,white_snr20,ECE_T - ECE,-0.03952,False
+ece_bins,15 equal-width,ft-small,white_snr20,ECE,0.08183,True
+ece_bins,15 equal-width,ft-small,white_snr20,ECE_T,0.04493,True
+ece_bins,15 equal-width,ft-small,white_snr20,ECE_T - ECE,-0.0369,True
+ece_bins,20 equal-width,ft-small,white_snr20,ECE,0.0838,False
+ece_bins,20 equal-width,ft-small,white_snr20,ECE_T,0.04444,False
+ece_bins,20 equal-width,ft-small,white_snr20,ECE_T - ECE,-0.03936,False
+ece_bins,15 equal-mass,ft-small,white_snr20,ECE,0.0816,False
+ece_bins,15 equal-mass,ft-small,white_snr20,ECE_T,0.04105,False
+ece_bins,15 equal-mass,ft-small,white_snr20,ECE_T - ECE,-0.04055,False
+ece_bins,10 equal-width,ft-small,white_snr5,ECE,0.09833,False
+ece_bins,10 equal-width,ft-small,white_snr5,ECE_T,0.03886,False
+ece_bins,10 equal-width,ft-small,white_snr5,ECE_T - ECE,-0.05947,False
+ece_bins,15 equal-width,ft-small,white_snr5,ECE,0.09833,True
+ece_bins,15 equal-width,ft-small,white_snr5,ECE_T,0.03941,True
+ece_bins,15 equal-width,ft-small,white_snr5,ECE_T - ECE,-0.05892,True
+ece_bins,20 equal-width,ft-small,white_snr5,ECE,0.09833,False
+ece_bins,20 equal-width,ft-small,white_snr5,ECE_T,0.04018,False
+ece_bins,20 equal-width,ft-small,white_snr5,ECE_T - ECE,-0.05815,False
+ece_bins,15 equal-mass,ft-small,white_snr5,ECE,0.09833,False
+ece_bins,15 equal-mass,ft-small,white_snr5,ECE_T,0.04245,False
+ece_bins,15 equal-mass,ft-small,white_snr5,ECE_T - ECE,-0.05588,False
+ece_bins,10 equal-width,ft-tiny,babble_snr0,ECE,0.02045,False
+ece_bins,10 equal-width,ft-tiny,babble_snr0,ECE_T,0.02698,False
+ece_bins,10 equal-width,ft-tiny,babble_snr0,ECE_T - ECE,0.00653,False
+ece_bins,15 equal-width,ft-tiny,babble_snr0,ECE,0.02234,True
+ece_bins,15 equal-width,ft-tiny,babble_snr0,ECE_T,0.02739,True
+ece_bins,15 equal-width,ft-tiny,babble_snr0,ECE_T - ECE,0.00505,True
+ece_bins,20 equal-width,ft-tiny,babble_snr0,ECE,0.02477,False
+ece_bins,20 equal-width,ft-tiny,babble_snr0,ECE_T,0.02867,False
+ece_bins,20 equal-width,ft-tiny,babble_snr0,ECE_T - ECE,0.0039,False
+ece_bins,15 equal-mass,ft-tiny,babble_snr0,ECE,0.02438,False
+ece_bins,15 equal-mass,ft-tiny,babble_snr0,ECE_T,0.02589,False
+ece_bins,15 equal-mass,ft-tiny,babble_snr0,ECE_T - ECE,0.0015,False
+ece_bins,10 equal-width,ft-tiny,babble_snr10,ECE,0.05129,False
+ece_bins,10 equal-width,ft-tiny,babble_snr10,ECE_T,0.05905,False
+ece_bins,10 equal-width,ft-tiny,babble_snr10,ECE_T - ECE,0.00776,False
+ece_bins,15 equal-width,ft-tiny,babble_snr10,ECE,0.05597,True
+ece_bins,15 equal-width,ft-tiny,babble_snr10,ECE_T,0.05523,True
+ece_bins,15 equal-width,ft-tiny,babble_snr10,ECE_T - ECE,-0.00074,True
+ece_bins,20 equal-width,ft-tiny,babble_snr10,ECE,0.06172,False
+ece_bins,20 equal-width,ft-tiny,babble_snr10,ECE_T,0.06095,False
+ece_bins,20 equal-width,ft-tiny,babble_snr10,ECE_T - ECE,-0.00078,False
+ece_bins,15 equal-mass,ft-tiny,babble_snr10,ECE,0.05692,False
+ece_bins,15 equal-mass,ft-tiny,babble_snr10,ECE_T,0.05547,False
+ece_bins,15 equal-mass,ft-tiny,babble_snr10,ECE_T - ECE,-0.00145,False
+ece_bins,10 equal-width,ft-tiny,babble_snr20,ECE,0.06081,False
+ece_bins,10 equal-width,ft-tiny,babble_snr20,ECE_T,0.06063,False
+ece_bins,10 equal-width,ft-tiny,babble_snr20,ECE_T - ECE,-0.00018,False
+ece_bins,15 equal-width,ft-tiny,babble_snr20,ECE,0.0631,True
+ece_bins,15 equal-width,ft-tiny,babble_snr20,ECE_T,0.06754,True
+ece_bins,15 equal-width,ft-tiny,babble_snr20,ECE_T - ECE,0.00443,True
+ece_bins,20 equal-width,ft-tiny,babble_snr20,ECE,0.06336,False
+ece_bins,20 equal-width,ft-tiny,babble_snr20,ECE_T,0.06563,False
+ece_bins,20 equal-width,ft-tiny,babble_snr20,ECE_T - ECE,0.00227,False
+ece_bins,15 equal-mass,ft-tiny,babble_snr20,ECE,0.05653,False
+ece_bins,15 equal-mass,ft-tiny,babble_snr20,ECE_T,0.06999,False
+ece_bins,15 equal-mass,ft-tiny,babble_snr20,ECE_T - ECE,0.01347,False
+ece_bins,10 equal-width,ft-tiny,babble_snr5,ECE,0.03928,False
+ece_bins,10 equal-width,ft-tiny,babble_snr5,ECE_T,0.05845,False
+ece_bins,10 equal-width,ft-tiny,babble_snr5,ECE_T - ECE,0.01917,False
+ece_bins,15 equal-width,ft-tiny,babble_snr5,ECE,0.04092,True
+ece_bins,15 equal-width,ft-tiny,babble_snr5,ECE_T,0.05635,True
+ece_bins,15 equal-width,ft-tiny,babble_snr5,ECE_T - ECE,0.01543,True
+ece_bins,20 equal-width,ft-tiny,babble_snr5,ECE,0.04397,False
+ece_bins,20 equal-width,ft-tiny,babble_snr5,ECE_T,0.06085,False
+ece_bins,20 equal-width,ft-tiny,babble_snr5,ECE_T - ECE,0.01688,False
+ece_bins,15 equal-mass,ft-tiny,babble_snr5,ECE,0.0417,False
+ece_bins,15 equal-mass,ft-tiny,babble_snr5,ECE_T,0.05605,False
+ece_bins,15 equal-mass,ft-tiny,babble_snr5,ECE_T - ECE,0.01435,False
+ece_bins,10 equal-width,ft-tiny,clean,ECE,0.05422,False
+ece_bins,10 equal-width,ft-tiny,clean,ECE_T,0.06305,False
+ece_bins,10 equal-width,ft-tiny,clean,ECE_T - ECE,0.00884,False
+ece_bins,15 equal-width,ft-tiny,clean,ECE,0.05429,True
+ece_bins,15 equal-width,ft-tiny,clean,ECE_T,0.0617,True
+ece_bins,15 equal-width,ft-tiny,clean,ECE_T - ECE,0.00741,True
+ece_bins,20 equal-width,ft-tiny,clean,ECE,0.05673,False
+ece_bins,20 equal-width,ft-tiny,clean,ECE_T,0.06596,False
+ece_bins,20 equal-width,ft-tiny,clean,ECE_T - ECE,0.00923,False
+ece_bins,15 equal-mass,ft-tiny,clean,ECE,0.05579,False
+ece_bins,15 equal-mass,ft-tiny,clean,ECE_T,0.06395,False
+ece_bins,15 equal-mass,ft-tiny,clean,ECE_T - ECE,0.00816,False
+ece_bins,10 equal-width,ft-tiny,gsm,ECE,0.05437,False
+ece_bins,10 equal-width,ft-tiny,gsm,ECE_T,0.05922,False
+ece_bins,10 equal-width,ft-tiny,gsm,ECE_T - ECE,0.00484,False
+ece_bins,15 equal-width,ft-tiny,gsm,ECE,0.05888,True
+ece_bins,15 equal-width,ft-tiny,gsm,ECE_T,0.05736,True
+ece_bins,15 equal-width,ft-tiny,gsm,ECE_T - ECE,-0.00152,True
+ece_bins,20 equal-width,ft-tiny,gsm,ECE,0.05451,False
+ece_bins,20 equal-width,ft-tiny,gsm,ECE_T,0.05973,False
+ece_bins,20 equal-width,ft-tiny,gsm,ECE_T - ECE,0.00523,False
+ece_bins,15 equal-mass,ft-tiny,gsm,ECE,0.05529,False
+ece_bins,15 equal-mass,ft-tiny,gsm,ECE_T,0.05871,False
+ece_bins,15 equal-mass,ft-tiny,gsm,ECE_T - ECE,0.00342,False
+ece_bins,10 equal-width,ft-tiny,mulaw,ECE,0.05349,False
+ece_bins,10 equal-width,ft-tiny,mulaw,ECE_T,0.04989,False
+ece_bins,10 equal-width,ft-tiny,mulaw,ECE_T - ECE,-0.0036,False
+ece_bins,15 equal-width,ft-tiny,mulaw,ECE,0.06098,True
+ece_bins,15 equal-width,ft-tiny,mulaw,ECE_T,0.04974,True
+ece_bins,15 equal-width,ft-tiny,mulaw,ECE_T - ECE,-0.01125,True
+ece_bins,20 equal-width,ft-tiny,mulaw,ECE,0.06325,False
+ece_bins,20 equal-width,ft-tiny,mulaw,ECE_T,0.05596,False
+ece_bins,20 equal-width,ft-tiny,mulaw,ECE_T - ECE,-0.00729,False
+ece_bins,15 equal-mass,ft-tiny,mulaw,ECE,0.06302,False
+ece_bins,15 equal-mass,ft-tiny,mulaw,ECE_T,0.05099,False
+ece_bins,15 equal-mass,ft-tiny,mulaw,ECE_T - ECE,-0.01203,False
+ece_bins,10 equal-width,ft-tiny,nb8k,ECE,0.05917,False
+ece_bins,10 equal-width,ft-tiny,nb8k,ECE_T,0.05968,False
+ece_bins,10 equal-width,ft-tiny,nb8k,ECE_T - ECE,0.0005,False
+ece_bins,15 equal-width,ft-tiny,nb8k,ECE,0.05895,True
+ece_bins,15 equal-width,ft-tiny,nb8k,ECE_T,0.05941,True
+ece_bins,15 equal-width,ft-tiny,nb8k,ECE_T - ECE,0.00046,True
+ece_bins,20 equal-width,ft-tiny,nb8k,ECE,0.06299,False
+ece_bins,20 equal-width,ft-tiny,nb8k,ECE_T,0.06271,False
+ece_bins,20 equal-width,ft-tiny,nb8k,ECE_T - ECE,-0.00028,False
+ece_bins,15 equal-mass,ft-tiny,nb8k,ECE,0.0539,False
+ece_bins,15 equal-mass,ft-tiny,nb8k,ECE_T,0.05942,False
+ece_bins,15 equal-mass,ft-tiny,nb8k,ECE_T - ECE,0.00552,False
+ece_bins,10 equal-width,ft-tiny,opus_16k,ECE,0.05302,False
+ece_bins,10 equal-width,ft-tiny,opus_16k,ECE_T,0.05053,False
+ece_bins,10 equal-width,ft-tiny,opus_16k,ECE_T - ECE,-0.0025,False
+ece_bins,15 equal-width,ft-tiny,opus_16k,ECE,0.0577,True
+ece_bins,15 equal-width,ft-tiny,opus_16k,ECE_T,0.04952,True
+ece_bins,15 equal-width,ft-tiny,opus_16k,ECE_T - ECE,-0.00818,True
+ece_bins,20 equal-width,ft-tiny,opus_16k,ECE,0.05513,False
+ece_bins,20 equal-width,ft-tiny,opus_16k,ECE_T,0.0543,False
+ece_bins,20 equal-width,ft-tiny,opus_16k,ECE_T - ECE,-0.00083,False
+ece_bins,15 equal-mass,ft-tiny,opus_16k,ECE,0.05422,False
+ece_bins,15 equal-mass,ft-tiny,opus_16k,ECE_T,0.05566,False
+ece_bins,15 equal-mass,ft-tiny,opus_16k,ECE_T - ECE,0.00144,False
+ece_bins,10 equal-width,ft-tiny,opus_8k,ECE,0.04866,False
+ece_bins,10 equal-width,ft-tiny,opus_8k,ECE_T,0.05563,False
+ece_bins,10 equal-width,ft-tiny,opus_8k,ECE_T - ECE,0.00697,False
+ece_bins,15 equal-width,ft-tiny,opus_8k,ECE,0.05128,True
+ece_bins,15 equal-width,ft-tiny,opus_8k,ECE_T,0.0572,True
+ece_bins,15 equal-width,ft-tiny,opus_8k,ECE_T - ECE,0.00591,True
+ece_bins,20 equal-width,ft-tiny,opus_8k,ECE,0.05487,False
+ece_bins,20 equal-width,ft-tiny,opus_8k,ECE_T,0.06483,False
+ece_bins,20 equal-width,ft-tiny,opus_8k,ECE_T - ECE,0.00996,False
+ece_bins,15 equal-mass,ft-tiny,opus_8k,ECE,0.05282,False
+ece_bins,15 equal-mass,ft-tiny,opus_8k,ECE_T,0.0586,False
+ece_bins,15 equal-mass,ft-tiny,opus_8k,ECE_T - ECE,0.00577,False
+ece_bins,10 equal-width,ft-tiny,phone_call,ECE,0.03302,False
+ece_bins,10 equal-width,ft-tiny,phone_call,ECE_T,0.03001,False
+ece_bins,10 equal-width,ft-tiny,phone_call,ECE_T - ECE,-0.00301,False
+ece_bins,15 equal-width,ft-tiny,phone_call,ECE,0.03407,True
+ece_bins,15 equal-width,ft-tiny,phone_call,ECE_T,0.02531,True
+ece_bins,15 equal-width,ft-tiny,phone_call,ECE_T - ECE,-0.00876,True
+ece_bins,20 equal-width,ft-tiny,phone_call,ECE,0.03475,False
+ece_bins,20 equal-width,ft-tiny,phone_call,ECE_T,0.03471,False
+ece_bins,20 equal-width,ft-tiny,phone_call,ECE_T - ECE,-4e-05,False
+ece_bins,15 equal-mass,ft-tiny,phone_call,ECE,0.03372,False
+ece_bins,15 equal-mass,ft-tiny,phone_call,ECE_T,0.02829,False
+ece_bins,15 equal-mass,ft-tiny,phone_call,ECE_T - ECE,-0.00543,False
+ece_bins,10 equal-width,ft-tiny,white_snr0,ECE,0.04419,False
+ece_bins,10 equal-width,ft-tiny,white_snr0,ECE_T,0.03101,False
+ece_bins,10 equal-width,ft-tiny,white_snr0,ECE_T - ECE,-0.01318,False
+ece_bins,15 equal-width,ft-tiny,white_snr0,ECE,0.04409,True
+ece_bins,15 equal-width,ft-tiny,white_snr0,ECE_T,0.03056,True
+ece_bins,15 equal-width,ft-tiny,white_snr0,ECE_T - ECE,-0.01353,True
+ece_bins,20 equal-width,ft-tiny,white_snr0,ECE,0.04445,False
+ece_bins,20 equal-width,ft-tiny,white_snr0,ECE_T,0.03652,False
+ece_bins,20 equal-width,ft-tiny,white_snr0,ECE_T - ECE,-0.00793,False
+ece_bins,15 equal-mass,ft-tiny,white_snr0,ECE,0.04684,False
+ece_bins,15 equal-mass,ft-tiny,white_snr0,ECE_T,0.03233,False
+ece_bins,15 equal-mass,ft-tiny,white_snr0,ECE_T - ECE,-0.01451,False
+ece_bins,10 equal-width,ft-tiny,white_snr10,ECE,0.0456,False
+ece_bins,10 equal-width,ft-tiny,white_snr10,ECE_T,0.05806,False
+ece_bins,10 equal-width,ft-tiny,white_snr10,ECE_T - ECE,0.01246,False
+ece_bins,15 equal-width,ft-tiny,white_snr10,ECE,0.0585,True
+ece_bins,15 equal-width,ft-tiny,white_snr10,ECE_T,0.06375,True
+ece_bins,15 equal-width,ft-tiny,white_snr10,ECE_T - ECE,0.00525,True
+ece_bins,20 equal-width,ft-tiny,white_snr10,ECE,0.05523,False
+ece_bins,20 equal-width,ft-tiny,white_snr10,ECE_T,0.06168,False
+ece_bins,20 equal-width,ft-tiny,white_snr10,ECE_T - ECE,0.00645,False
+ece_bins,15 equal-mass,ft-tiny,white_snr10,ECE,0.04721,False
+ece_bins,15 equal-mass,ft-tiny,white_snr10,ECE_T,0.06619,False
+ece_bins,15 equal-mass,ft-tiny,white_snr10,ECE_T - ECE,0.01898,False
+ece_bins,10 equal-width,ft-tiny,white_snr20,ECE,0.05301,False
+ece_bins,10 equal-width,ft-tiny,white_snr20,ECE_T,0.04974,False
+ece_bins,10 equal-width,ft-tiny,white_snr20,ECE_T - ECE,-0.00328,False
+ece_bins,15 equal-width,ft-tiny,white_snr20,ECE,0.05378,True
+ece_bins,15 equal-width,ft-tiny,white_snr20,ECE_T,0.05478,True
+ece_bins,15 equal-width,ft-tiny,white_snr20,ECE_T - ECE,0.001,True
+ece_bins,20 equal-width,ft-tiny,white_snr20,ECE,0.05306,False
+ece_bins,20 equal-width,ft-tiny,white_snr20,ECE_T,0.05399,False
+ece_bins,20 equal-width,ft-tiny,white_snr20,ECE_T - ECE,0.00093,False
+ece_bins,15 equal-mass,ft-tiny,white_snr20,ECE,0.05275,False
+ece_bins,15 equal-mass,ft-tiny,white_snr20,ECE_T,0.05227,False
+ece_bins,15 equal-mass,ft-tiny,white_snr20,ECE_T - ECE,-0.00048,False
+ece_bins,10 equal-width,ft-tiny,white_snr5,ECE,0.03009,False
+ece_bins,10 equal-width,ft-tiny,white_snr5,ECE_T,0.05931,False
+ece_bins,10 equal-width,ft-tiny,white_snr5,ECE_T - ECE,0.02922,False
+ece_bins,15 equal-width,ft-tiny,white_snr5,ECE,0.03157,True
+ece_bins,15 equal-width,ft-tiny,white_snr5,ECE_T,0.05724,True
+ece_bins,15 equal-width,ft-tiny,white_snr5,ECE_T - ECE,0.02568,True
+ece_bins,20 equal-width,ft-tiny,white_snr5,ECE,0.0328,False
+ece_bins,20 equal-width,ft-tiny,white_snr5,ECE_T,0.05931,False
+ece_bins,20 equal-width,ft-tiny,white_snr5,ECE_T - ECE,0.02651,False
+ece_bins,15 equal-mass,ft-tiny,white_snr5,ECE,0.03375,False
+ece_bins,15 equal-mass,ft-tiny,white_snr5,ECE_T,0.05767,False
+ece_bins,15 equal-mass,ft-tiny,white_snr5,ECE_T - ECE,0.02392,False
+filter_tau,keep 70% of cal (tau=0.6161),ft-tiny,babble_snr0,rejected_%,100.0,False
+filter_tau,keep 70% of cal (tau=0.6161),ft-tiny,babble_snr0,n_kept,0.0,False
+filter_tau,keep 70% of cal (tau=0.6161),ft-tiny,babble_snr0,kept_WER_%,,False
+filter_tau,keep 70% of cal (tau=0.6161),ft-tiny,babble_snr0,all_WER_%,93.96731,False
+filter_tau,keep 70% of cal (tau=0.6161),ft-tiny,babble_snr10,rejected_%,82.5,False
+filter_tau,keep 70% of cal (tau=0.6161),ft-tiny,babble_snr10,n_kept,35.0,False
+filter_tau,keep 70% of cal (tau=0.6161),ft-tiny,babble_snr10,kept_WER_%,31.37996,False
+filter_tau,keep 70% of cal (tau=0.6161),ft-tiny,babble_snr10,all_WER_%,54.32392,False
+filter_tau,keep 70% of cal (tau=0.6161),ft-tiny,babble_snr20,rejected_%,40.5,False
+filter_tau,keep 70% of cal (tau=0.6161),ft-tiny,babble_snr20,n_kept,119.0,False
+filter_tau,keep 70% of cal (tau=0.6161),ft-tiny,babble_snr20,kept_WER_%,33.92675,False
+filter_tau,keep 70% of cal (tau=0.6161),ft-tiny,babble_snr20,all_WER_%,41.87221,False
+filter_tau,keep 70% of cal (tau=0.6161),ft-tiny,babble_snr5,rejected_%,97.5,False
+filter_tau,keep 70% of cal (tau=0.6161),ft-tiny,babble_snr5,n_kept,5.0,False
+filter_tau,keep 70% of cal (tau=0.6161),ft-tiny,babble_snr5,kept_WER_%,,False
+filter_tau,keep 70% of cal (tau=0.6161),ft-tiny,babble_snr5,all_WER_%,71.70877,False
+filter_tau,keep 70% of cal (tau=0.6161),ft-tiny,clean,rejected_%,37.5,False
+filter_tau,keep 70% of cal (tau=0.6161),ft-tiny,clean,n_kept,125.0,False
+filter_tau,keep 70% of cal (tau=0.6161),ft-tiny,clean,kept_WER_%,32.37376,False
+filter_tau,keep 70% of cal (tau=0.6161),ft-tiny,clean,all_WER_%,39.13819,False
+filter_tau,keep 70% of cal (tau=0.6161),ft-tiny,gsm,rejected_%,63.5,False
+filter_tau,keep 70% of cal (tau=0.6161),ft-tiny,gsm,n_kept,73.0,False
+filter_tau,keep 70% of cal (tau=0.6161),ft-tiny,gsm,kept_WER_%,32.57642,False
+filter_tau,keep 70% of cal (tau=0.6161),ft-tiny,gsm,all_WER_%,47.60773,False
+filter_tau,keep 70% of cal (tau=0.6161),ft-tiny,mulaw,rejected_%,44.0,False
+filter_tau,keep 70% of cal (tau=0.6161),ft-tiny,mulaw,n_kept,112.0,False
+filter_tau,keep 70% of cal (tau=0.6161),ft-tiny,mulaw,kept_WER_%,35.30969,False
+filter_tau,keep 70% of cal (tau=0.6161),ft-tiny,mulaw,all_WER_%,42.94205,False
+filter_tau,keep 70% of cal (tau=0.6161),ft-tiny,nb8k,rejected_%,62.0,False
+filter_tau,keep 70% of cal (tau=0.6161),ft-tiny,nb8k,n_kept,76.0,False
+filter_tau,keep 70% of cal (tau=0.6161),ft-tiny,nb8k,kept_WER_%,35.64041,False
+filter_tau,keep 70% of cal (tau=0.6161),ft-tiny,nb8k,all_WER_%,47.34027,False
+filter_tau,keep 70% of cal (tau=0.6161),ft-tiny,opus_16k,rejected_%,39.5,False
+filter_tau,keep 70% of cal (tau=0.6161),ft-tiny,opus_16k,n_kept,121.0,False
+filter_tau,keep 70% of cal (tau=0.6161),ft-tiny,opus_16k,kept_WER_%,33.44611,False
+filter_tau,keep 70% of cal (tau=0.6161),ft-tiny,opus_16k,all_WER_%,41.04012,False
+filter_tau,keep 70% of cal (tau=0.6161),ft-tiny,opus_8k,rejected_%,67.0,False
+filter_tau,keep 70% of cal (tau=0.6161),ft-tiny,opus_8k,n_kept,66.0,False
+filter_tau,keep 70% of cal (tau=0.6161),ft-tiny,opus_8k,kept_WER_%,32.85164,False
+filter_tau,keep 70% of cal (tau=0.6161),ft-tiny,opus_8k,all_WER_%,49.03418,False
+filter_tau,keep 70% of cal (tau=0.6161),ft-tiny,phone_call,rejected_%,98.0,False
+filter_tau,keep 70% of cal (tau=0.6161),ft-tiny,phone_call,n_kept,4.0,False
+filter_tau,keep 70% of cal (tau=0.6161),ft-tiny,phone_call,kept_WER_%,,False
+filter_tau,keep 70% of cal (tau=0.6161),ft-tiny,phone_call,all_WER_%,77.32541,False
+filter_tau,keep 70% of cal (tau=0.6161),ft-tiny,white_snr0,rejected_%,100.0,False
+filter_tau,keep 70% of cal (tau=0.6161),ft-tiny,white_snr0,n_kept,0.0,False
+filter_tau,keep 70% of cal (tau=0.6161),ft-tiny,white_snr0,kept_WER_%,,False
+filter_tau,keep 70% of cal (tau=0.6161),ft-tiny,white_snr0,all_WER_%,91.5899,False
+filter_tau,keep 70% of cal (tau=0.6161),ft-tiny,white_snr10,rejected_%,88.0,False
+filter_tau,keep 70% of cal (tau=0.6161),ft-tiny,white_snr10,n_kept,24.0,False
+filter_tau,keep 70% of cal (tau=0.6161),ft-tiny,white_snr10,kept_WER_%,32.79133,False
+filter_tau,keep 70% of cal (tau=0.6161),ft-tiny,white_snr10,all_WER_%,62.40713,False
+filter_tau,keep 70% of cal (tau=0.6161),ft-tiny,white_snr20,rejected_%,55.5,False
+filter_tau,keep 70% of cal (tau=0.6161),ft-tiny,white_snr20,n_kept,89.0,False
+filter_tau,keep 70% of cal (tau=0.6161),ft-tiny,white_snr20,kept_WER_%,33.57909,False
+filter_tau,keep 70% of cal (tau=0.6161),ft-tiny,white_snr20,all_WER_%,45.97325,False
+filter_tau,keep 70% of cal (tau=0.6161),ft-tiny,white_snr5,rejected_%,97.0,False
+filter_tau,keep 70% of cal (tau=0.6161),ft-tiny,white_snr5,n_kept,6.0,False
+filter_tau,keep 70% of cal (tau=0.6161),ft-tiny,white_snr5,kept_WER_%,,False
+filter_tau,keep 70% of cal (tau=0.6161),ft-tiny,white_snr5,all_WER_%,74.23477,False
+filter_tau,keep 80% of cal (tau=0.5614),ft-tiny,babble_snr0,rejected_%,100.0,False
+filter_tau,keep 80% of cal (tau=0.5614),ft-tiny,babble_snr0,n_kept,0.0,False
+filter_tau,keep 80% of cal (tau=0.5614),ft-tiny,babble_snr0,kept_WER_%,,False
+filter_tau,keep 80% of cal (tau=0.5614),ft-tiny,babble_snr0,all_WER_%,93.96731,False
+filter_tau,keep 80% of cal (tau=0.5614),ft-tiny,babble_snr10,rejected_%,66.0,False
+filter_tau,keep 80% of cal (tau=0.5614),ft-tiny,babble_snr10,n_kept,68.0,False
+filter_tau,keep 80% of cal (tau=0.5614),ft-tiny,babble_snr10,kept_WER_%,36.47364,False
+filter_tau,keep 80% of cal (tau=0.5614),ft-tiny,babble_snr10,all_WER_%,54.32392,False
+filter_tau,keep 80% of cal (tau=0.5614),ft-tiny,babble_snr20,rejected_%,26.0,False
+filter_tau,keep 80% of cal (tau=0.5614),ft-tiny,babble_snr20,n_kept,148.0,False
+filter_tau,keep 80% of cal (tau=0.5614),ft-tiny,babble_snr20,kept_WER_%,36.54699,False
+filter_tau,keep 80% of cal (tau=0.5614),ft-tiny,babble_snr20,all_WER_%,41.87221,False
+filter_tau,keep 80% of cal (tau=0.5614),ft-tiny,babble_snr5,rejected_%,93.0,False
+filter_tau,keep 80% of cal (tau=0.5614),ft-tiny,babble_snr5,n_kept,14.0,False
+filter_tau,keep 80% of cal (tau=0.5614),ft-tiny,babble_snr5,kept_WER_%,37.3057,False
+filter_tau,keep 80% of cal (tau=0.5614),ft-tiny,babble_snr5,all_WER_%,71.70877,False
+filter_tau,keep 80% of cal (tau=0.5614),ft-tiny,clean,rejected_%,23.0,False
+filter_tau,keep 80% of cal (tau=0.5614),ft-tiny,clean,n_kept,154.0,False
+filter_tau,keep 80% of cal (tau=0.5614),ft-tiny,clean,kept_WER_%,34.39908,False
+filter_tau,keep 80% of cal (tau=0.5614),ft-tiny,clean,all_WER_%,39.13819,False
+filter_tau,keep 80% of cal (tau=0.5614),ft-tiny,gsm,rejected_%,42.0,False
+filter_tau,keep 80% of cal (tau=0.5614),ft-tiny,gsm,n_kept,116.0,False
+filter_tau,keep 80% of cal (tau=0.5614),ft-tiny,gsm,kept_WER_%,38.80748,False
+filter_tau,keep 80% of cal (tau=0.5614),ft-tiny,gsm,all_WER_%,47.60773,False
+filter_tau,keep 80% of cal (tau=0.5614),ft-tiny,mulaw,rejected_%,29.5,False
+filter_tau,keep 80% of cal (tau=0.5614),ft-tiny,mulaw,n_kept,141.0,False
+filter_tau,keep 80% of cal (tau=0.5614),ft-tiny,mulaw,kept_WER_%,37.14048,False
+filter_tau,keep 80% of cal (tau=0.5614),ft-tiny,mulaw,all_WER_%,42.94205,False
+filter_tau,keep 80% of cal (tau=0.5614),ft-tiny,nb8k,rejected_%,43.5,False
+filter_tau,keep 80% of cal (tau=0.5614),ft-tiny,nb8k,n_kept,113.0,False
+filter_tau,keep 80% of cal (tau=0.5614),ft-tiny,nb8k,kept_WER_%,39.37134,False
+filter_tau,keep 80% of cal (tau=0.5614),ft-tiny,nb8k,all_WER_%,47.34027,False
+filter_tau,keep 80% of cal (tau=0.5614),ft-tiny,opus_16k,rejected_%,26.5,False
+filter_tau,keep 80% of cal (tau=0.5614),ft-tiny,opus_16k,n_kept,147.0,False
+filter_tau,keep 80% of cal (tau=0.5614),ft-tiny,opus_16k,kept_WER_%,35.13189,False
+filter_tau,keep 80% of cal (tau=0.5614),ft-tiny,opus_16k,all_WER_%,41.04012,False
+filter_tau,keep 80% of cal (tau=0.5614),ft-tiny,opus_8k,rejected_%,50.0,False
+filter_tau,keep 80% of cal (tau=0.5614),ft-tiny,opus_8k,n_kept,100.0,False
+filter_tau,keep 80% of cal (tau=0.5614),ft-tiny,opus_8k,kept_WER_%,38.02902,False
+filter_tau,keep 80% of cal (tau=0.5614),ft-tiny,opus_8k,all_WER_%,49.03418,False
+filter_tau,keep 80% of cal (tau=0.5614),ft-tiny,phone_call,rejected_%,95.0,False
+filter_tau,keep 80% of cal (tau=0.5614),ft-tiny,phone_call,n_kept,10.0,False
+filter_tau,keep 80% of cal (tau=0.5614),ft-tiny,phone_call,kept_WER_%,38.96104,False
+filter_tau,keep 80% of cal (tau=0.5614),ft-tiny,phone_call,all_WER_%,77.32541,False
+filter_tau,keep 80% of cal (tau=0.5614),ft-tiny,white_snr0,rejected_%,100.0,False
+filter_tau,keep 80% of cal (tau=0.5614),ft-tiny,white_snr0,n_kept,0.0,False
+filter_tau,keep 80% of cal (tau=0.5614),ft-tiny,white_snr0,kept_WER_%,,False
+filter_tau,keep 80% of cal (tau=0.5614),ft-tiny,white_snr0,all_WER_%,91.5899,False
+filter_tau,keep 80% of cal (tau=0.5614),ft-tiny,white_snr10,rejected_%,83.0,False
+filter_tau,keep 80% of cal (tau=0.5614),ft-tiny,white_snr10,n_kept,34.0,False
+filter_tau,keep 80% of cal (tau=0.5614),ft-tiny,white_snr10,kept_WER_%,37.27915,False
+filter_tau,keep 80% of cal (tau=0.5614),ft-tiny,white_snr10,all_WER_%,62.40713,False
+filter_tau,keep 80% of cal (tau=0.5614),ft-tiny,white_snr20,rejected_%,39.0,False
+filter_tau,keep 80% of cal (tau=0.5614),ft-tiny,white_snr20,n_kept,122.0,False
+filter_tau,keep 80% of cal (tau=0.5614),ft-tiny,white_snr20,kept_WER_%,37.76291,False
+filter_tau,keep 80% of cal (tau=0.5614),ft-tiny,white_snr20,all_WER_%,45.97325,False
+filter_tau,keep 80% of cal (tau=0.5614),ft-tiny,white_snr5,rejected_%,94.0,False
+filter_tau,keep 80% of cal (tau=0.5614),ft-tiny,white_snr5,n_kept,12.0,False
+filter_tau,keep 80% of cal (tau=0.5614),ft-tiny,white_snr5,kept_WER_%,38.29787,False
+filter_tau,keep 80% of cal (tau=0.5614),ft-tiny,white_snr5,all_WER_%,74.23477,False
+filter_tau,keep 90% of cal (tau=0.5022),ft-tiny,babble_snr0,rejected_%,100.0,True
+filter_tau,keep 90% of cal (tau=0.5022),ft-tiny,babble_snr0,n_kept,0.0,True
+filter_tau,keep 90% of cal (tau=0.5022),ft-tiny,babble_snr0,kept_WER_%,,True
+filter_tau,keep 90% of cal (tau=0.5022),ft-tiny,babble_snr0,all_WER_%,93.96731,True
+filter_tau,keep 90% of cal (tau=0.5022),ft-tiny,babble_snr10,rejected_%,49.0,True
+filter_tau,keep 90% of cal (tau=0.5022),ft-tiny,babble_snr10,n_kept,102.0,True
+filter_tau,keep 90% of cal (tau=0.5022),ft-tiny,babble_snr10,kept_WER_%,43.39513,True
+filter_tau,keep 90% of cal (tau=0.5022),ft-tiny,babble_snr10,all_WER_%,54.32392,True
+filter_tau,keep 90% of cal (tau=0.5022),ft-tiny,babble_snr20,rejected_%,12.5,True
+filter_tau,keep 90% of cal (tau=0.5022),ft-tiny,babble_snr20,n_kept,175.0,True
+filter_tau,keep 90% of cal (tau=0.5022),ft-tiny,babble_snr20,kept_WER_%,39.11874,True
+filter_tau,keep 90% of cal (tau=0.5022),ft-tiny,babble_snr20,all_WER_%,41.87221,True
+filter_tau,keep 90% of cal (tau=0.5022),ft-tiny,babble_snr5,rejected_%,86.0,True
+filter_tau,keep 90% of cal (tau=0.5022),ft-tiny,babble_snr5,n_kept,28.0,True
+filter_tau,keep 90% of cal (tau=0.5022),ft-tiny,babble_snr5,kept_WER_%,44.92754,True
+filter_tau,keep 90% of cal (tau=0.5022),ft-tiny,babble_snr5,all_WER_%,71.70877,True
+filter_tau,keep 90% of cal (tau=0.5022),ft-tiny,clean,rejected_%,13.0,True
+filter_tau,keep 90% of cal (tau=0.5022),ft-tiny,clean,n_kept,174.0,True
+filter_tau,keep 90% of cal (tau=0.5022),ft-tiny,clean,kept_WER_%,36.2585,True
+filter_tau,keep 90% of cal (tau=0.5022),ft-tiny,clean,all_WER_%,39.13819,True
+filter_tau,keep 90% of cal (tau=0.5022),ft-tiny,gsm,rejected_%,27.5,True
+filter_tau,keep 90% of cal (tau=0.5022),ft-tiny,gsm,n_kept,145.0,True
+filter_tau,keep 90% of cal (tau=0.5022),ft-tiny,gsm,kept_WER_%,41.15243,True
+filter_tau,keep 90% of cal (tau=0.5022),ft-tiny,gsm,all_WER_%,47.60773,True
+filter_tau,keep 90% of cal (tau=0.5022),ft-tiny,mulaw,rejected_%,17.5,True
+filter_tau,keep 90% of cal (tau=0.5022),ft-tiny,mulaw,n_kept,165.0,True
+filter_tau,keep 90% of cal (tau=0.5022),ft-tiny,mulaw,kept_WER_%,39.32905,True
+filter_tau,keep 90% of cal (tau=0.5022),ft-tiny,mulaw,all_WER_%,42.94205,True
+filter_tau,keep 90% of cal (tau=0.5022),ft-tiny,nb8k,rejected_%,25.5,True
+filter_tau,keep 90% of cal (tau=0.5022),ft-tiny,nb8k,n_kept,149.0,True
+filter_tau,keep 90% of cal (tau=0.5022),ft-tiny,nb8k,kept_WER_%,42.09696,True
+filter_tau,keep 90% of cal (tau=0.5022),ft-tiny,nb8k,all_WER_%,47.34027,True
+filter_tau,keep 90% of cal (tau=0.5022),ft-tiny,opus_16k,rejected_%,14.5,True
+filter_tau,keep 90% of cal (tau=0.5022),ft-tiny,opus_16k,n_kept,171.0,True
+filter_tau,keep 90% of cal (tau=0.5022),ft-tiny,opus_16k,kept_WER_%,37.40982,True
+filter_tau,keep 90% of cal (tau=0.5022),ft-tiny,opus_16k,all_WER_%,41.04012,True
+filter_tau,keep 90% of cal (tau=0.5022),ft-tiny,opus_8k,rejected_%,34.0,True
+filter_tau,keep 90% of cal (tau=0.5022),ft-tiny,opus_8k,n_kept,132.0,True
+filter_tau,keep 90% of cal (tau=0.5022),ft-tiny,opus_8k,kept_WER_%,41.80543,True
+filter_tau,keep 90% of cal (tau=0.5022),ft-tiny,opus_8k,all_WER_%,49.03418,True
+filter_tau,keep 90% of cal (tau=0.5022),ft-tiny,phone_call,rejected_%,92.0,True
+filter_tau,keep 90% of cal (tau=0.5022),ft-tiny,phone_call,n_kept,16.0,True
+filter_tau,keep 90% of cal (tau=0.5022),ft-tiny,phone_call,kept_WER_%,42.61603,True
+filter_tau,keep 90% of cal (tau=0.5022),ft-tiny,phone_call,all_WER_%,77.32541,True
+filter_tau,keep 90% of cal (tau=0.5022),ft-tiny,white_snr0,rejected_%,100.0,True
+filter_tau,keep 90% of cal (tau=0.5022),ft-tiny,white_snr0,n_kept,0.0,True
+filter_tau,keep 90% of cal (tau=0.5022),ft-tiny,white_snr0,kept_WER_%,,True
+filter_tau,keep 90% of cal (tau=0.5022),ft-tiny,white_snr0,all_WER_%,91.5899,True
+filter_tau,keep 90% of cal (tau=0.5022),ft-tiny,white_snr10,rejected_%,74.0,True
+filter_tau,keep 90% of cal (tau=0.5022),ft-tiny,white_snr10,n_kept,52.0,True
+filter_tau,keep 90% of cal (tau=0.5022),ft-tiny,white_snr10,kept_WER_%,40.86758,True
+filter_tau,keep 90% of cal (tau=0.5022),ft-tiny,white_snr10,all_WER_%,62.40713,True
+filter_tau,keep 90% of cal (tau=0.5022),ft-tiny,white_snr20,rejected_%,23.0,True
+filter_tau,keep 90% of cal (tau=0.5022),ft-tiny,white_snr20,n_kept,154.0,True
+filter_tau,keep 90% of cal (tau=0.5022),ft-tiny,white_snr20,kept_WER_%,40.68383,True
+filter_tau,keep 90% of cal (tau=0.5022),ft-tiny,white_snr20,all_WER_%,45.97325,True
+filter_tau,keep 90% of cal (tau=0.5022),ft-tiny,white_snr5,rejected_%,88.5,True
+filter_tau,keep 90% of cal (tau=0.5022),ft-tiny,white_snr5,n_kept,23.0,True
+filter_tau,keep 90% of cal (tau=0.5022),ft-tiny,white_snr5,kept_WER_%,40.0,True
+filter_tau,keep 90% of cal (tau=0.5022),ft-tiny,white_snr5,all_WER_%,74.23477,True
+filter_tau,keep 95% of cal (tau=0.4620),ft-tiny,babble_snr0,rejected_%,99.5,False
+filter_tau,keep 95% of cal (tau=0.4620),ft-tiny,babble_snr0,n_kept,1.0,False
+filter_tau,keep 95% of cal (tau=0.4620),ft-tiny,babble_snr0,kept_WER_%,,False
+filter_tau,keep 95% of cal (tau=0.4620),ft-tiny,babble_snr0,all_WER_%,93.96731,False
+filter_tau,keep 95% of cal (tau=0.4620),ft-tiny,babble_snr10,rejected_%,33.5,False
+filter_tau,keep 95% of cal (tau=0.4620),ft-tiny,babble_snr10,n_kept,133.0,False
+filter_tau,keep 95% of cal (tau=0.4620),ft-tiny,babble_snr10,kept_WER_%,46.40639,False
+filter_tau,keep 95% of cal (tau=0.4620),ft-tiny,babble_snr10,all_WER_%,54.32392,False
+filter_tau,keep 95% of cal (tau=0.4620),ft-tiny,babble_snr20,rejected_%,10.0,False
+filter_tau,keep 95% of cal (tau=0.4620),ft-tiny,babble_snr20,n_kept,180.0,False
+filter_tau,keep 95% of cal (tau=0.4620),ft-tiny,babble_snr20,kept_WER_%,39.81723,False
+filter_tau,keep 95% of cal (tau=0.4620),ft-tiny,babble_snr20,all_WER_%,41.87221,False
+filter_tau,keep 95% of cal (tau=0.4620),ft-tiny,babble_snr5,rejected_%,83.0,False
+filter_tau,keep 95% of cal (tau=0.4620),ft-tiny,babble_snr5,n_kept,34.0,False
+filter_tau,keep 95% of cal (tau=0.4620),ft-tiny,babble_snr5,kept_WER_%,46.71968,False
+filter_tau,keep 95% of cal (tau=0.4620),ft-tiny,babble_snr5,all_WER_%,71.70877,False
+filter_tau,keep 95% of cal (tau=0.4620),ft-tiny,clean,rejected_%,6.0,False
+filter_tau,keep 95% of cal (tau=0.4620),ft-tiny,clean,n_kept,188.0,False
+filter_tau,keep 95% of cal (tau=0.4620),ft-tiny,clean,kept_WER_%,37.98813,False
+filter_tau,keep 95% of cal (tau=0.4620),ft-tiny,clean,all_WER_%,39.13819,False
+filter_tau,keep 95% of cal (tau=0.4620),ft-tiny,gsm,rejected_%,19.5,False
+filter_tau,keep 95% of cal (tau=0.4620),ft-tiny,gsm,n_kept,161.0,False
+filter_tau,keep 95% of cal (tau=0.4620),ft-tiny,gsm,kept_WER_%,42.94118,False
+filter_tau,keep 95% of cal (tau=0.4620),ft-tiny,gsm,all_WER_%,47.60773,False
+filter_tau,keep 95% of cal (tau=0.4620),ft-tiny,mulaw,rejected_%,8.5,False
+filter_tau,keep 95% of cal (tau=0.4620),ft-tiny,mulaw,n_kept,183.0,False
+filter_tau,keep 95% of cal (tau=0.4620),ft-tiny,mulaw,kept_WER_%,41.00162,False
+filter_tau,keep 95% of cal (tau=0.4620),ft-tiny,mulaw,all_WER_%,42.94205,False
+filter_tau,keep 95% of cal (tau=0.4620),ft-tiny,nb8k,rejected_%,20.5,False
+filter_tau,keep 95% of cal (tau=0.4620),ft-tiny,nb8k,n_kept,159.0,False
+filter_tau,keep 95% of cal (tau=0.4620),ft-tiny,nb8k,kept_WER_%,43.19109,False
+filter_tau,keep 95% of cal (tau=0.4620),ft-tiny,nb8k,all_WER_%,47.34027,False
+filter_tau,keep 95% of cal (tau=0.4620),ft-tiny,opus_16k,rejected_%,10.5,False
+filter_tau,keep 95% of cal (tau=0.4620),ft-tiny,opus_16k,n_kept,179.0,False
+filter_tau,keep 95% of cal (tau=0.4620),ft-tiny,opus_16k,kept_WER_%,38.28176,False
+filter_tau,keep 95% of cal (tau=0.4620),ft-tiny,opus_16k,all_WER_%,41.04012,False
+filter_tau,keep 95% of cal (tau=0.4620),ft-tiny,opus_8k,rejected_%,28.0,False
+filter_tau,keep 95% of cal (tau=0.4620),ft-tiny,opus_8k,n_kept,144.0,False
+filter_tau,keep 95% of cal (tau=0.4620),ft-tiny,opus_8k,kept_WER_%,43.12373,False
+filter_tau,keep 95% of cal (tau=0.4620),ft-tiny,opus_8k,all_WER_%,49.03418,False
+filter_tau,keep 95% of cal (tau=0.4620),ft-tiny,phone_call,rejected_%,90.0,False
+filter_tau,keep 95% of cal (tau=0.4620),ft-tiny,phone_call,n_kept,20.0,False
+filter_tau,keep 95% of cal (tau=0.4620),ft-tiny,phone_call,kept_WER_%,43.23432,False
+filter_tau,keep 95% of cal (tau=0.4620),ft-tiny,phone_call,all_WER_%,77.32541,False
+filter_tau,keep 95% of cal (tau=0.4620),ft-tiny,white_snr0,rejected_%,100.0,False
+filter_tau,keep 95% of cal (tau=0.4620),ft-tiny,white_snr0,n_kept,0.0,False
+filter_tau,keep 95% of cal (tau=0.4620),ft-tiny,white_snr0,kept_WER_%,,False
+filter_tau,keep 95% of cal (tau=0.4620),ft-tiny,white_snr0,all_WER_%,91.5899,False
+filter_tau,keep 95% of cal (tau=0.4620),ft-tiny,white_snr10,rejected_%,65.0,False
+filter_tau,keep 95% of cal (tau=0.4620),ft-tiny,white_snr10,n_kept,70.0,False
+filter_tau,keep 95% of cal (tau=0.4620),ft-tiny,white_snr10,kept_WER_%,45.27987,False
+filter_tau,keep 95% of cal (tau=0.4620),ft-tiny,white_snr10,all_WER_%,62.40713,False
+filter_tau,keep 95% of cal (tau=0.4620),ft-tiny,white_snr20,rejected_%,16.5,False
+filter_tau,keep 95% of cal (tau=0.4620),ft-tiny,white_snr20,n_kept,167.0,False
+filter_tau,keep 95% of cal (tau=0.4620),ft-tiny,white_snr20,kept_WER_%,42.28188,False
+filter_tau,keep 95% of cal (tau=0.4620),ft-tiny,white_snr20,all_WER_%,45.97325,False
+filter_tau,keep 95% of cal (tau=0.4620),ft-tiny,white_snr5,rejected_%,84.0,False
+filter_tau,keep 95% of cal (tau=0.4620),ft-tiny,white_snr5,n_kept,32.0,False
+filter_tau,keep 95% of cal (tau=0.4620),ft-tiny,white_snr5,kept_WER_%,46.51163,False
+filter_tau,keep 95% of cal (tau=0.4620),ft-tiny,white_snr5,all_WER_%,74.23477,False
+filter_tau,keep 70% of cal (tau=0.6833),ft-base,babble_snr0,rejected_%,100.0,False
+filter_tau,keep 70% of cal (tau=0.6833),ft-base,babble_snr0,n_kept,0.0,False
+filter_tau,keep 70% of cal (tau=0.6833),ft-base,babble_snr0,kept_WER_%,,False
+filter_tau,keep 70% of cal (tau=0.6833),ft-base,babble_snr0,all_WER_%,84.72511,False
+filter_tau,keep 70% of cal (tau=0.6833),ft-base,babble_snr10,rejected_%,65.0,False
+filter_tau,keep 70% of cal (tau=0.6833),ft-base,babble_snr10,n_kept,70.0,False
+filter_tau,keep 70% of cal (tau=0.6833),ft-base,babble_snr10,kept_WER_%,27.41208,False
+filter_tau,keep 70% of cal (tau=0.6833),ft-base,babble_snr10,all_WER_%,41.60475,False
+filter_tau,keep 70% of cal (tau=0.6833),ft-base,babble_snr20,rejected_%,38.5,False
+filter_tau,keep 70% of cal (tau=0.6833),ft-base,babble_snr20,n_kept,123.0,False
+filter_tau,keep 70% of cal (tau=0.6833),ft-base,babble_snr20,kept_WER_%,27.71996,False
+filter_tau,keep 70% of cal (tau=0.6833),ft-base,babble_snr20,all_WER_%,33.43239,False
+filter_tau,keep 70% of cal (tau=0.6833),ft-base,babble_snr5,rejected_%,92.5,False
+filter_tau,keep 70% of cal (tau=0.6833),ft-base,babble_snr5,n_kept,15.0,False
+filter_tau,keep 70% of cal (tau=0.6833),ft-base,babble_snr5,kept_WER_%,21.65899,False
+filter_tau,keep 70% of cal (tau=0.6833),ft-base,babble_snr5,all_WER_%,57.56315,False
+filter_tau,keep 70% of cal (tau=0.6833),ft-base,clean,rejected_%,30.5,False
+filter_tau,keep 70% of cal (tau=0.6833),ft-base,clean,n_kept,139.0,False
+filter_tau,keep 70% of cal (tau=0.6833),ft-base,clean,kept_WER_%,26.33779,False
+filter_tau,keep 70% of cal (tau=0.6833),ft-base,clean,all_WER_%,31.20357,False
+filter_tau,keep 70% of cal (tau=0.6833),ft-base,gsm,rejected_%,57.5,False
+filter_tau,keep 70% of cal (tau=0.6833),ft-base,gsm,n_kept,85.0,False
+filter_tau,keep 70% of cal (tau=0.6833),ft-base,gsm,kept_WER_%,27.85259,False
+filter_tau,keep 70% of cal (tau=0.6833),ft-base,gsm,all_WER_%,38.51412,False
+filter_tau,keep 70% of cal (tau=0.6833),ft-base,mulaw,rejected_%,42.0,False
+filter_tau,keep 70% of cal (tau=0.6833),ft-base,mulaw,n_kept,116.0,False
+filter_tau,keep 70% of cal (tau=0.6833),ft-base,mulaw,kept_WER_%,26.54101,False
+filter_tau,keep 70% of cal (tau=0.6833),ft-base,mulaw,all_WER_%,34.23477,False
+filter_tau,keep 70% of cal (tau=0.6833),ft-base,nb8k,rejected_%,56.0,False
+filter_tau,keep 70% of cal (tau=0.6833),ft-base,nb8k,n_kept,88.0,False
+filter_tau,keep 70% of cal (tau=0.6833),ft-base,nb8k,kept_WER_%,26.9986,False
+filter_tau,keep 70% of cal (tau=0.6833),ft-base,nb8k,all_WER_%,36.93908,False
+filter_tau,keep 70% of cal (tau=0.6833),ft-base,opus_16k,rejected_%,35.5,False
+filter_tau,keep 70% of cal (tau=0.6833),ft-base,opus_16k,n_kept,129.0,False
+filter_tau,keep 70% of cal (tau=0.6833),ft-base,opus_16k,kept_WER_%,26.31103,False
+filter_tau,keep 70% of cal (tau=0.6833),ft-base,opus_16k,all_WER_%,32.80832,False
+filter_tau,keep 70% of cal (tau=0.6833),ft-base,opus_8k,rejected_%,61.5,False
+filter_tau,keep 70% of cal (tau=0.6833),ft-base,opus_8k,n_kept,77.0,False
+filter_tau,keep 70% of cal (tau=0.6833),ft-base,opus_8k,kept_WER_%,28.39216,False
+filter_tau,keep 70% of cal (tau=0.6833),ft-base,opus_8k,all_WER_%,40.26746,False
+filter_tau,keep 70% of cal (tau=0.6833),ft-base,phone_call,rejected_%,95.0,False
+filter_tau,keep 70% of cal (tau=0.6833),ft-base,phone_call,n_kept,10.0,False
+filter_tau,keep 70% of cal (tau=0.6833),ft-base,phone_call,kept_WER_%,32.94798,False
+filter_tau,keep 70% of cal (tau=0.6833),ft-base,phone_call,all_WER_%,64.10104,False
+filter_tau,keep 70% of cal (tau=0.6833),ft-base,white_snr0,rejected_%,99.0,False
+filter_tau,keep 70% of cal (tau=0.6833),ft-base,white_snr0,n_kept,2.0,False
+filter_tau,keep 70% of cal (tau=0.6833),ft-base,white_snr0,kept_WER_%,,False
+filter_tau,keep 70% of cal (tau=0.6833),ft-base,white_snr0,all_WER_%,75.6315,False
+filter_tau,keep 70% of cal (tau=0.6833),ft-base,white_snr10,rejected_%,82.5,False
+filter_tau,keep 70% of cal (tau=0.6833),ft-base,white_snr10,n_kept,35.0,False
+filter_tau,keep 70% of cal (tau=0.6833),ft-base,white_snr10,kept_WER_%,30.24119,False
+filter_tau,keep 70% of cal (tau=0.6833),ft-base,white_snr10,all_WER_%,48.05349,False
+filter_tau,keep 70% of cal (tau=0.6833),ft-base,white_snr20,rejected_%,43.0,False
+filter_tau,keep 70% of cal (tau=0.6833),ft-base,white_snr20,n_kept,114.0,False
+filter_tau,keep 70% of cal (tau=0.6833),ft-base,white_snr20,kept_WER_%,29.04393,False
+filter_tau,keep 70% of cal (tau=0.6833),ft-base,white_snr20,all_WER_%,35.92868,False
+filter_tau,keep 70% of cal (tau=0.6833),ft-base,white_snr5,rejected_%,94.5,False
+filter_tau,keep 70% of cal (tau=0.6833),ft-base,white_snr5,n_kept,11.0,False
+filter_tau,keep 70% of cal (tau=0.6833),ft-base,white_snr5,kept_WER_%,25.0,False
+filter_tau,keep 70% of cal (tau=0.6833),ft-base,white_snr5,all_WER_%,60.68351,False
+filter_tau,keep 80% of cal (tau=0.6470),ft-base,babble_snr0,rejected_%,100.0,False
+filter_tau,keep 80% of cal (tau=0.6470),ft-base,babble_snr0,n_kept,0.0,False
+filter_tau,keep 80% of cal (tau=0.6470),ft-base,babble_snr0,kept_WER_%,,False
+filter_tau,keep 80% of cal (tau=0.6470),ft-base,babble_snr0,all_WER_%,84.72511,False
+filter_tau,keep 80% of cal (tau=0.6470),ft-base,babble_snr10,rejected_%,55.5,False
+filter_tau,keep 80% of cal (tau=0.6470),ft-base,babble_snr10,n_kept,89.0,False
+filter_tau,keep 80% of cal (tau=0.6470),ft-base,babble_snr10,kept_WER_%,27.5886,False
+filter_tau,keep 80% of cal (tau=0.6470),ft-base,babble_snr10,all_WER_%,41.60475,False
+filter_tau,keep 80% of cal (tau=0.6470),ft-base,babble_snr20,rejected_%,27.0,False
+filter_tau,keep 80% of cal (tau=0.6470),ft-base,babble_snr20,n_kept,146.0,False
+filter_tau,keep 80% of cal (tau=0.6470),ft-base,babble_snr20,kept_WER_%,28.78909,False
+filter_tau,keep 80% of cal (tau=0.6470),ft-base,babble_snr20,all_WER_%,33.43239,False
+filter_tau,keep 80% of cal (tau=0.6470),ft-base,babble_snr5,rejected_%,88.0,False
+filter_tau,keep 80% of cal (tau=0.6470),ft-base,babble_snr5,n_kept,24.0,False
+filter_tau,keep 80% of cal (tau=0.6470),ft-base,babble_snr5,kept_WER_%,26.66667,False
+filter_tau,keep 80% of cal (tau=0.6470),ft-base,babble_snr5,all_WER_%,57.56315,False
+filter_tau,keep 80% of cal (tau=0.6470),ft-base,clean,rejected_%,21.5,False
+filter_tau,keep 80% of cal (tau=0.6470),ft-base,clean,n_kept,157.0,False
+filter_tau,keep 80% of cal (tau=0.6470),ft-base,clean,kept_WER_%,26.89732,False
+filter_tau,keep 80% of cal (tau=0.6470),ft-base,clean,all_WER_%,31.20357,False
+filter_tau,keep 80% of cal (tau=0.6470),ft-base,gsm,rejected_%,48.0,False
+filter_tau,keep 80% of cal (tau=0.6470),ft-base,gsm,n_kept,104.0,False
+filter_tau,keep 80% of cal (tau=0.6470),ft-base,gsm,kept_WER_%,29.02494,False
+filter_tau,keep 80% of cal (tau=0.6470),ft-base,gsm,all_WER_%,38.51412,False
+filter_tau,keep 80% of cal (tau=0.6470),ft-base,mulaw,rejected_%,32.0,False
+filter_tau,keep 80% of cal (tau=0.6470),ft-base,mulaw,n_kept,136.0,False
+filter_tau,keep 80% of cal (tau=0.6470),ft-base,mulaw,kept_WER_%,27.91612,False
+filter_tau,keep 80% of cal (tau=0.6470),ft-base,mulaw,all_WER_%,34.23477,False
+filter_tau,keep 80% of cal (tau=0.6470),ft-base,nb8k,rejected_%,41.5,False
+filter_tau,keep 80% of cal (tau=0.6470),ft-base,nb8k,n_kept,117.0,False
+filter_tau,keep 80% of cal (tau=0.6470),ft-base,nb8k,kept_WER_%,30.20202,False
+filter_tau,keep 80% of cal (tau=0.6470),ft-base,nb8k,all_WER_%,36.93908,False
+filter_tau,keep 80% of cal (tau=0.6470),ft-base,opus_16k,rejected_%,25.0,False
+filter_tau,keep 80% of cal (tau=0.6470),ft-base,opus_16k,n_kept,150.0,False
+filter_tau,keep 80% of cal (tau=0.6470),ft-base,opus_16k,kept_WER_%,28.11526,False
+filter_tau,keep 80% of cal (tau=0.6470),ft-base,opus_16k,all_WER_%,32.80832,False
+filter_tau,keep 80% of cal (tau=0.6470),ft-base,opus_8k,rejected_%,55.0,False
+filter_tau,keep 80% of cal (tau=0.6470),ft-base,opus_8k,n_kept,90.0,False
+filter_tau,keep 80% of cal (tau=0.6470),ft-base,opus_8k,kept_WER_%,29.20295,False
+filter_tau,keep 80% of cal (tau=0.6470),ft-base,opus_8k,all_WER_%,40.26746,False
+filter_tau,keep 80% of cal (tau=0.6470),ft-base,phone_call,rejected_%,93.5,False
+filter_tau,keep 80% of cal (tau=0.6470),ft-base,phone_call,n_kept,13.0,False
+filter_tau,keep 80% of cal (tau=0.6470),ft-base,phone_call,kept_WER_%,30.09709,False
+filter_tau,keep 80% of cal (tau=0.6470),ft-base,phone_call,all_WER_%,64.10104,False
+filter_tau,keep 80% of cal (tau=0.6470),ft-base,white_snr0,rejected_%,98.5,False
+filter_tau,keep 80% of cal (tau=0.6470),ft-base,white_snr0,n_kept,3.0,False
+filter_tau,keep 80% of cal (tau=0.6470),ft-base,white_snr0,kept_WER_%,,False
+filter_tau,keep 80% of cal (tau=0.6470),ft-base,white_snr0,all_WER_%,75.6315,False
+filter_tau,keep 80% of cal (tau=0.6470),ft-base,white_snr10,rejected_%,74.0,False
+filter_tau,keep 80% of cal (tau=0.6470),ft-base,white_snr10,n_kept,52.0,False
+filter_tau,keep 80% of cal (tau=0.6470),ft-base,white_snr10,kept_WER_%,31.54831,False
+filter_tau,keep 80% of cal (tau=0.6470),ft-base,white_snr10,all_WER_%,48.05349,False
+filter_tau,keep 80% of cal (tau=0.6470),ft-base,white_snr20,rejected_%,32.0,False
+filter_tau,keep 80% of cal (tau=0.6470),ft-base,white_snr20,n_kept,136.0,False
+filter_tau,keep 80% of cal (tau=0.6470),ft-base,white_snr20,kept_WER_%,29.78448,False
+filter_tau,keep 80% of cal (tau=0.6470),ft-base,white_snr20,all_WER_%,35.92868,False
+filter_tau,keep 80% of cal (tau=0.6470),ft-base,white_snr5,rejected_%,90.0,False
+filter_tau,keep 80% of cal (tau=0.6470),ft-base,white_snr5,n_kept,20.0,False
+filter_tau,keep 80% of cal (tau=0.6470),ft-base,white_snr5,kept_WER_%,31.3099,False
+filter_tau,keep 80% of cal (tau=0.6470),ft-base,white_snr5,all_WER_%,60.68351,False
+filter_tau,keep 90% of cal (tau=0.5752),ft-base,babble_snr0,rejected_%,100.0,True
+filter_tau,keep 90% of cal (tau=0.5752),ft-base,babble_snr0,n_kept,0.0,True
+filter_tau,keep 90% of cal (tau=0.5752),ft-base,babble_snr0,kept_WER_%,,True
+filter_tau,keep 90% of cal (tau=0.5752),ft-base,babble_snr0,all_WER_%,84.72511,True
+filter_tau,keep 90% of cal (tau=0.5752),ft-base,babble_snr10,rejected_%,31.5,True
+filter_tau,keep 90% of cal (tau=0.5752),ft-base,babble_snr10,n_kept,137.0,True
+filter_tau,keep 90% of cal (tau=0.5752),ft-base,babble_snr10,kept_WER_%,33.98184,True
+filter_tau,keep 90% of cal (tau=0.5752),ft-base,babble_snr10,all_WER_%,41.60475,True
+filter_tau,keep 90% of cal (tau=0.5752),ft-base,babble_snr20,rejected_%,10.0,True
+filter_tau,keep 90% of cal (tau=0.5752),ft-base,babble_snr20,n_kept,180.0,True
+filter_tau,keep 90% of cal (tau=0.5752),ft-base,babble_snr20,kept_WER_%,31.05366,True
+filter_tau,keep 90% of cal (tau=0.5752),ft-base,babble_snr20,all_WER_%,33.43239,True
+filter_tau,keep 90% of cal (tau=0.5752),ft-base,babble_snr5,rejected_%,74.0,True
+filter_tau,keep 90% of cal (tau=0.5752),ft-base,babble_snr5,n_kept,52.0,True
+filter_tau,keep 90% of cal (tau=0.5752),ft-base,babble_snr5,kept_WER_%,33.99751,True
+filter_tau,keep 90% of cal (tau=0.5752),ft-base,babble_snr5,all_WER_%,57.56315,True
+filter_tau,keep 90% of cal (tau=0.5752),ft-base,clean,rejected_%,10.0,True
+filter_tau,keep 90% of cal (tau=0.5752),ft-base,clean,n_kept,180.0,True
+filter_tau,keep 90% of cal (tau=0.5752),ft-base,clean,kept_WER_%,28.65973,True
+filter_tau,keep 90% of cal (tau=0.5752),ft-base,clean,all_WER_%,31.20357,True
+filter_tau,keep 90% of cal (tau=0.5752),ft-base,gsm,rejected_%,27.0,True
+filter_tau,keep 90% of cal (tau=0.5752),ft-base,gsm,n_kept,146.0,True
+filter_tau,keep 90% of cal (tau=0.5752),ft-base,gsm,kept_WER_%,32.81623,True
+filter_tau,keep 90% of cal (tau=0.5752),ft-base,gsm,all_WER_%,38.51412,True
+filter_tau,keep 90% of cal (tau=0.5752),ft-base,mulaw,rejected_%,16.0,True
+filter_tau,keep 90% of cal (tau=0.5752),ft-base,mulaw,n_kept,168.0,True
+filter_tau,keep 90% of cal (tau=0.5752),ft-base,mulaw,kept_WER_%,30.16701,True
+filter_tau,keep 90% of cal (tau=0.5752),ft-base,mulaw,all_WER_%,34.23477,True
+filter_tau,keep 90% of cal (tau=0.5752),ft-base,nb8k,rejected_%,23.0,True
+filter_tau,keep 90% of cal (tau=0.5752),ft-base,nb8k,n_kept,154.0,True
+filter_tau,keep 90% of cal (tau=0.5752),ft-base,nb8k,kept_WER_%,32.00765,True
+filter_tau,keep 90% of cal (tau=0.5752),ft-base,nb8k,all_WER_%,36.93908,True
+filter_tau,keep 90% of cal (tau=0.5752),ft-base,opus_16k,rejected_%,14.0,True
+filter_tau,keep 90% of cal (tau=0.5752),ft-base,opus_16k,n_kept,172.0,True
+filter_tau,keep 90% of cal (tau=0.5752),ft-base,opus_16k,kept_WER_%,29.18937,True
+filter_tau,keep 90% of cal (tau=0.5752),ft-base,opus_16k,all_WER_%,32.80832,True
+filter_tau,keep 90% of cal (tau=0.5752),ft-base,opus_8k,rejected_%,32.5,True
+filter_tau,keep 90% of cal (tau=0.5752),ft-base,opus_8k,n_kept,135.0,True
+filter_tau,keep 90% of cal (tau=0.5752),ft-base,opus_8k,kept_WER_%,32.80909,True
+filter_tau,keep 90% of cal (tau=0.5752),ft-base,opus_8k,all_WER_%,40.26746,True
+filter_tau,keep 90% of cal (tau=0.5752),ft-base,phone_call,rejected_%,87.5,True
+filter_tau,keep 90% of cal (tau=0.5752),ft-base,phone_call,n_kept,25.0,True
+filter_tau,keep 90% of cal (tau=0.5752),ft-base,phone_call,kept_WER_%,37.37864,True
+filter_tau,keep 90% of cal (tau=0.5752),ft-base,phone_call,all_WER_%,64.10104,True
+filter_tau,keep 90% of cal (tau=0.5752),ft-base,white_snr0,rejected_%,96.5,True
+filter_tau,keep 90% of cal (tau=0.5752),ft-base,white_snr0,n_kept,7.0,True
+filter_tau,keep 90% of cal (tau=0.5752),ft-base,white_snr0,kept_WER_%,,True
+filter_tau,keep 90% of cal (tau=0.5752),ft-base,white_snr0,all_WER_%,75.6315,True
+filter_tau,keep 90% of cal (tau=0.5752),ft-base,white_snr10,rejected_%,50.5,True
+filter_tau,keep 90% of cal (tau=0.5752),ft-base,white_snr10,n_kept,99.0,True
+filter_tau,keep 90% of cal (tau=0.5752),ft-base,white_snr10,kept_WER_%,36.64671,True
+filter_tau,keep 90% of cal (tau=0.5752),ft-base,white_snr10,all_WER_%,48.05349,True
+filter_tau,keep 90% of cal (tau=0.5752),ft-base,white_snr20,rejected_%,14.0,True
+filter_tau,keep 90% of cal (tau=0.5752),ft-base,white_snr20,n_kept,172.0,True
+filter_tau,keep 90% of cal (tau=0.5752),ft-base,white_snr20,kept_WER_%,33.11441,True
+filter_tau,keep 90% of cal (tau=0.5752),ft-base,white_snr20,all_WER_%,35.92868,True
+filter_tau,keep 90% of cal (tau=0.5752),ft-base,white_snr5,rejected_%,81.0,True
+filter_tau,keep 90% of cal (tau=0.5752),ft-base,white_snr5,n_kept,38.0,True
+filter_tau,keep 90% of cal (tau=0.5752),ft-base,white_snr5,kept_WER_%,37.98978,True
+filter_tau,keep 90% of cal (tau=0.5752),ft-base,white_snr5,all_WER_%,60.68351,True
+filter_tau,keep 95% of cal (tau=0.5281),ft-base,babble_snr0,rejected_%,98.5,False
+filter_tau,keep 95% of cal (tau=0.5281),ft-base,babble_snr0,n_kept,3.0,False
+filter_tau,keep 95% of cal (tau=0.5281),ft-base,babble_snr0,kept_WER_%,,False
+filter_tau,keep 95% of cal (tau=0.5281),ft-base,babble_snr0,all_WER_%,84.72511,False
+filter_tau,keep 95% of cal (tau=0.5281),ft-base,babble_snr10,rejected_%,18.0,False
+filter_tau,keep 95% of cal (tau=0.5281),ft-base,babble_snr10,n_kept,164.0,False
+filter_tau,keep 95% of cal (tau=0.5281),ft-base,babble_snr10,kept_WER_%,37.33766,False
+filter_tau,keep 95% of cal (tau=0.5281),ft-base,babble_snr10,all_WER_%,41.60475,False
+filter_tau,keep 95% of cal (tau=0.5281),ft-base,babble_snr20,rejected_%,5.0,False
+filter_tau,keep 95% of cal (tau=0.5281),ft-base,babble_snr20,n_kept,190.0,False
+filter_tau,keep 95% of cal (tau=0.5281),ft-base,babble_snr20,kept_WER_%,31.78726,False
+filter_tau,keep 95% of cal (tau=0.5281),ft-base,babble_snr20,all_WER_%,33.43239,False
+filter_tau,keep 95% of cal (tau=0.5281),ft-base,babble_snr5,rejected_%,66.5,False
+filter_tau,keep 95% of cal (tau=0.5281),ft-base,babble_snr5,n_kept,67.0,False
+filter_tau,keep 95% of cal (tau=0.5281),ft-base,babble_snr5,kept_WER_%,37.02326,False
+filter_tau,keep 95% of cal (tau=0.5281),ft-base,babble_snr5,all_WER_%,57.56315,False
+filter_tau,keep 95% of cal (tau=0.5281),ft-base,clean,rejected_%,6.0,False
+filter_tau,keep 95% of cal (tau=0.5281),ft-base,clean,n_kept,188.0,False
+filter_tau,keep 95% of cal (tau=0.5281),ft-base,clean,kept_WER_%,29.78458,False
+filter_tau,keep 95% of cal (tau=0.5281),ft-base,clean,all_WER_%,31.20357,False
+filter_tau,keep 95% of cal (tau=0.5281),ft-base,gsm,rejected_%,17.5,False
+filter_tau,keep 95% of cal (tau=0.5281),ft-base,gsm,n_kept,165.0,False
+filter_tau,keep 95% of cal (tau=0.5281),ft-base,gsm,kept_WER_%,34.55256,False
+filter_tau,keep 95% of cal (tau=0.5281),ft-base,gsm,all_WER_%,38.51412,False
+filter_tau,keep 95% of cal (tau=0.5281),ft-base,mulaw,rejected_%,8.5,False
+filter_tau,keep 95% of cal (tau=0.5281),ft-base,mulaw,n_kept,183.0,False
+filter_tau,keep 95% of cal (tau=0.5281),ft-base,mulaw,kept_WER_%,31.89103,False
+filter_tau,keep 95% of cal (tau=0.5281),ft-base,mulaw,all_WER_%,34.23477,False
+filter_tau,keep 95% of cal (tau=0.5281),ft-base,nb8k,rejected_%,15.0,False
+filter_tau,keep 95% of cal (tau=0.5281),ft-base,nb8k,n_kept,170.0,False
+filter_tau,keep 95% of cal (tau=0.5281),ft-base,nb8k,kept_WER_%,32.82706,False
+filter_tau,keep 95% of cal (tau=0.5281),ft-base,nb8k,all_WER_%,36.93908,False
+filter_tau,keep 95% of cal (tau=0.5281),ft-base,opus_16k,rejected_%,8.0,False
+filter_tau,keep 95% of cal (tau=0.5281),ft-base,opus_16k,n_kept,184.0,False
+filter_tau,keep 95% of cal (tau=0.5281),ft-base,opus_16k,kept_WER_%,30.68766,False
+filter_tau,keep 95% of cal (tau=0.5281),ft-base,opus_16k,all_WER_%,32.80832,False
+filter_tau,keep 95% of cal (tau=0.5281),ft-base,opus_8k,rejected_%,23.5,False
+filter_tau,keep 95% of cal (tau=0.5281),ft-base,opus_8k,n_kept,153.0,False
+filter_tau,keep 95% of cal (tau=0.5281),ft-base,opus_8k,kept_WER_%,34.6229,False
+filter_tau,keep 95% of cal (tau=0.5281),ft-base,opus_8k,all_WER_%,40.26746,False
+filter_tau,keep 95% of cal (tau=0.5281),ft-base,phone_call,rejected_%,82.5,False
+filter_tau,keep 95% of cal (tau=0.5281),ft-base,phone_call,n_kept,35.0,False
+filter_tau,keep 95% of cal (tau=0.5281),ft-base,phone_call,kept_WER_%,38.37012,False
+filter_tau,keep 95% of cal (tau=0.5281),ft-base,phone_call,all_WER_%,64.10104,False
+filter_tau,keep 95% of cal (tau=0.5281),ft-base,white_snr0,rejected_%,93.0,False
+filter_tau,keep 95% of cal (tau=0.5281),ft-base,white_snr0,n_kept,14.0,False
+filter_tau,keep 95% of cal (tau=0.5281),ft-base,white_snr0,kept_WER_%,40.36697,False
+filter_tau,keep 95% of cal (tau=0.5281),ft-base,white_snr0,all_WER_%,75.6315,False
+filter_tau,keep 95% of cal (tau=0.5281),ft-base,white_snr10,rejected_%,35.5,False
+filter_tau,keep 95% of cal (tau=0.5281),ft-base,white_snr10,n_kept,129.0,False
+filter_tau,keep 95% of cal (tau=0.5281),ft-base,white_snr10,kept_WER_%,39.91655,False
+filter_tau,keep 95% of cal (tau=0.5281),ft-base,white_snr10,all_WER_%,48.05349,False
+filter_tau,keep 95% of cal (tau=0.5281),ft-base,white_snr20,rejected_%,8.0,False
+filter_tau,keep 95% of cal (tau=0.5281),ft-base,white_snr20,n_kept,184.0,False
+filter_tau,keep 95% of cal (tau=0.5281),ft-base,white_snr20,kept_WER_%,33.96226,False
+filter_tau,keep 95% of cal (tau=0.5281),ft-base,white_snr20,all_WER_%,35.92868,False
+filter_tau,keep 95% of cal (tau=0.5281),ft-base,white_snr5,rejected_%,75.0,False
+filter_tau,keep 95% of cal (tau=0.5281),ft-base,white_snr5,n_kept,50.0,False
+filter_tau,keep 95% of cal (tau=0.5281),ft-base,white_snr5,kept_WER_%,40.6053,False
+filter_tau,keep 95% of cal (tau=0.5281),ft-base,white_snr5,all_WER_%,60.68351,False
+filter_tau,keep 70% of cal (tau=0.7540),ft-small,babble_snr0,rejected_%,99.5,False
+filter_tau,keep 70% of cal (tau=0.7540),ft-small,babble_snr0,n_kept,1.0,False
+filter_tau,keep 70% of cal (tau=0.7540),ft-small,babble_snr0,kept_WER_%,,False
+filter_tau,keep 70% of cal (tau=0.7540),ft-small,babble_snr0,all_WER_%,70.19316,False
+filter_tau,keep 70% of cal (tau=0.7540),ft-small,babble_snr10,rejected_%,63.5,False
+filter_tau,keep 70% of cal (tau=0.7540),ft-small,babble_snr10,n_kept,73.0,False
+filter_tau,keep 70% of cal (tau=0.7540),ft-small,babble_snr10,kept_WER_%,20.24194,False
+filter_tau,keep 70% of cal (tau=0.7540),ft-small,babble_snr10,all_WER_%,31.7682,False
+filter_tau,keep 70% of cal (tau=0.7540),ft-small,babble_snr20,rejected_%,40.0,False
+filter_tau,keep 70% of cal (tau=0.7540),ft-small,babble_snr20,n_kept,120.0,False
+filter_tau,keep 70% of cal (tau=0.7540),ft-small,babble_snr20,kept_WER_%,22.18463,False
+filter_tau,keep 70% of cal (tau=0.7540),ft-small,babble_snr20,all_WER_%,27.28083,False
+filter_tau,keep 70% of cal (tau=0.7540),ft-small,babble_snr5,rejected_%,90.0,False
+filter_tau,keep 70% of cal (tau=0.7540),ft-small,babble_snr5,n_kept,20.0,False
+filter_tau,keep 70% of cal (tau=0.7540),ft-small,babble_snr5,kept_WER_%,20.13201,False
+filter_tau,keep 70% of cal (tau=0.7540),ft-small,babble_snr5,all_WER_%,42.40713,False
+filter_tau,keep 70% of cal (tau=0.7540),ft-small,clean,rejected_%,35.0,False
+filter_tau,keep 70% of cal (tau=0.7540),ft-small,clean,n_kept,130.0,False
+filter_tau,keep 70% of cal (tau=0.7540),ft-small,clean,kept_WER_%,19.63409,False
+filter_tau,keep 70% of cal (tau=0.7540),ft-small,clean,all_WER_%,26.30015,False
+filter_tau,keep 70% of cal (tau=0.7540),ft-small,gsm,rejected_%,54.5,False
+filter_tau,keep 70% of cal (tau=0.7540),ft-small,gsm,n_kept,91.0,False
+filter_tau,keep 70% of cal (tau=0.7540),ft-small,gsm,kept_WER_%,22.17364,False
+filter_tau,keep 70% of cal (tau=0.7540),ft-small,gsm,all_WER_%,31.5899,False
+filter_tau,keep 70% of cal (tau=0.7540),ft-small,mulaw,rejected_%,41.5,False
+filter_tau,keep 70% of cal (tau=0.7540),ft-small,mulaw,n_kept,117.0,False
+filter_tau,keep 70% of cal (tau=0.7540),ft-small,mulaw,kept_WER_%,22.01746,False
+filter_tau,keep 70% of cal (tau=0.7540),ft-small,mulaw,all_WER_%,28.17236,False
+filter_tau,keep 70% of cal (tau=0.7540),ft-small,nb8k,rejected_%,47.5,False
+filter_tau,keep 70% of cal (tau=0.7540),ft-small,nb8k,n_kept,105.0,False
+filter_tau,keep 70% of cal (tau=0.7540),ft-small,nb8k,kept_WER_%,21.26027,False
+filter_tau,keep 70% of cal (tau=0.7540),ft-small,nb8k,all_WER_%,29.71768,False
+filter_tau,keep 70% of cal (tau=0.7540),ft-small,opus_16k,rejected_%,38.5,False
+filter_tau,keep 70% of cal (tau=0.7540),ft-small,opus_16k,n_kept,123.0,False
+filter_tau,keep 70% of cal (tau=0.7540),ft-small,opus_16k,kept_WER_%,22.03469,False
+filter_tau,keep 70% of cal (tau=0.7540),ft-small,opus_16k,all_WER_%,27.3997,False
+filter_tau,keep 70% of cal (tau=0.7540),ft-small,opus_8k,rejected_%,61.0,False
+filter_tau,keep 70% of cal (tau=0.7540),ft-small,opus_8k,n_kept,78.0,False
+filter_tau,keep 70% of cal (tau=0.7540),ft-small,opus_8k,kept_WER_%,23.42007,False
+filter_tau,keep 70% of cal (tau=0.7540),ft-small,opus_8k,all_WER_%,34.14562,False
+filter_tau,keep 70% of cal (tau=0.7540),ft-small,phone_call,rejected_%,93.5,False
+filter_tau,keep 70% of cal (tau=0.7540),ft-small,phone_call,n_kept,13.0,False
+filter_tau,keep 70% of cal (tau=0.7540),ft-small,phone_call,kept_WER_%,25.22936,False
+filter_tau,keep 70% of cal (tau=0.7540),ft-small,phone_call,all_WER_%,51.263,False
+filter_tau,keep 70% of cal (tau=0.7540),ft-small,white_snr0,rejected_%,98.5,False
+filter_tau,keep 70% of cal (tau=0.7540),ft-small,white_snr0,n_kept,3.0,False
+filter_tau,keep 70% of cal (tau=0.7540),ft-small,white_snr0,kept_WER_%,,False
+filter_tau,keep 70% of cal (tau=0.7540),ft-small,white_snr0,all_WER_%,62.19911,False
+filter_tau,keep 70% of cal (tau=0.7540),ft-small,white_snr10,rejected_%,70.5,False
+filter_tau,keep 70% of cal (tau=0.7540),ft-small,white_snr10,n_kept,59.0,False
+filter_tau,keep 70% of cal (tau=0.7540),ft-small,white_snr10,kept_WER_%,22.11838,False
+filter_tau,keep 70% of cal (tau=0.7540),ft-small,white_snr10,all_WER_%,36.61218,False
+filter_tau,keep 70% of cal (tau=0.7540),ft-small,white_snr20,rejected_%,46.0,False
+filter_tau,keep 70% of cal (tau=0.7540),ft-small,white_snr20,n_kept,108.0,False
+filter_tau,keep 70% of cal (tau=0.7540),ft-small,white_snr20,kept_WER_%,20.59459,False
+filter_tau,keep 70% of cal (tau=0.7540),ft-small,white_snr20,all_WER_%,28.9153,False
+filter_tau,keep 70% of cal (tau=0.7540),ft-small,white_snr5,rejected_%,92.0,False
+filter_tau,keep 70% of cal (tau=0.7540),ft-small,white_snr5,n_kept,16.0,False
+filter_tau,keep 70% of cal (tau=0.7540),ft-small,white_snr5,kept_WER_%,18.54839,False
+filter_tau,keep 70% of cal (tau=0.7540),ft-small,white_snr5,all_WER_%,46.68648,False
+filter_tau,keep 80% of cal (tau=0.7094),ft-small,babble_snr0,rejected_%,98.0,False
+filter_tau,keep 80% of cal (tau=0.7094),ft-small,babble_snr0,n_kept,4.0,False
+filter_tau,keep 80% of cal (tau=0.7094),ft-small,babble_snr0,kept_WER_%,,False
+filter_tau,keep 80% of cal (tau=0.7094),ft-small,babble_snr0,all_WER_%,70.19316,False
+filter_tau,keep 80% of cal (tau=0.7094),ft-small,babble_snr10,rejected_%,46.0,False
+filter_tau,keep 80% of cal (tau=0.7094),ft-small,babble_snr10,n_kept,108.0,False
+filter_tau,keep 80% of cal (tau=0.7094),ft-small,babble_snr10,kept_WER_%,26.0,False
+filter_tau,keep 80% of cal (tau=0.7094),ft-small,babble_snr10,all_WER_%,31.7682,False
+filter_tau,keep 80% of cal (tau=0.7094),ft-small,babble_snr20,rejected_%,26.0,False
+filter_tau,keep 80% of cal (tau=0.7094),ft-small,babble_snr20,n_kept,148.0,False
+filter_tau,keep 80% of cal (tau=0.7094),ft-small,babble_snr20,kept_WER_%,23.39844,False
+filter_tau,keep 80% of cal (tau=0.7094),ft-small,babble_snr20,all_WER_%,27.28083,False
+filter_tau,keep 80% of cal (tau=0.7094),ft-small,babble_snr5,rejected_%,80.0,False
+filter_tau,keep 80% of cal (tau=0.7094),ft-small,babble_snr5,n_kept,40.0,False
+filter_tau,keep 80% of cal (tau=0.7094),ft-small,babble_snr5,kept_WER_%,25.83201,False
+filter_tau,keep 80% of cal (tau=0.7094),ft-small,babble_snr5,all_WER_%,42.40713,False
+filter_tau,keep 80% of cal (tau=0.7094),ft-small,clean,rejected_%,19.5,False
+filter_tau,keep 80% of cal (tau=0.7094),ft-small,clean,n_kept,161.0,False
+filter_tau,keep 80% of cal (tau=0.7094),ft-small,clean,kept_WER_%,22.86963,False
+filter_tau,keep 80% of cal (tau=0.7094),ft-small,clean,all_WER_%,26.30015,False
+filter_tau,keep 80% of cal (tau=0.7094),ft-small,gsm,rejected_%,36.5,False
+filter_tau,keep 80% of cal (tau=0.7094),ft-small,gsm,n_kept,127.0,False
+filter_tau,keep 80% of cal (tau=0.7094),ft-small,gsm,kept_WER_%,25.83754,False
+filter_tau,keep 80% of cal (tau=0.7094),ft-small,gsm,all_WER_%,31.5899,False
+filter_tau,keep 80% of cal (tau=0.7094),ft-small,mulaw,rejected_%,22.0,False
+filter_tau,keep 80% of cal (tau=0.7094),ft-small,mulaw,n_kept,156.0,False
+filter_tau,keep 80% of cal (tau=0.7094),ft-small,mulaw,kept_WER_%,24.52408,False
+filter_tau,keep 80% of cal (tau=0.7094),ft-small,mulaw,all_WER_%,28.17236,False
+filter_tau,keep 80% of cal (tau=0.7094),ft-small,nb8k,rejected_%,32.0,False
+filter_tau,keep 80% of cal (tau=0.7094),ft-small,nb8k,n_kept,136.0,False
+filter_tau,keep 80% of cal (tau=0.7094),ft-small,nb8k,kept_WER_%,23.6671,False
+filter_tau,keep 80% of cal (tau=0.7094),ft-small,nb8k,all_WER_%,29.71768,False
+filter_tau,keep 80% of cal (tau=0.7094),ft-small,opus_16k,rejected_%,23.5,False
+filter_tau,keep 80% of cal (tau=0.7094),ft-small,opus_16k,n_kept,153.0,False
+filter_tau,keep 80% of cal (tau=0.7094),ft-small,opus_16k,kept_WER_%,23.45351,False
+filter_tau,keep 80% of cal (tau=0.7094),ft-small,opus_16k,all_WER_%,27.3997,False
+filter_tau,keep 80% of cal (tau=0.7094),ft-small,opus_8k,rejected_%,44.0,False
+filter_tau,keep 80% of cal (tau=0.7094),ft-small,opus_8k,n_kept,112.0,False
+filter_tau,keep 80% of cal (tau=0.7094),ft-small,opus_8k,kept_WER_%,26.63502,False
+filter_tau,keep 80% of cal (tau=0.7094),ft-small,opus_8k,all_WER_%,34.14562,False
+filter_tau,keep 80% of cal (tau=0.7094),ft-small,phone_call,rejected_%,89.5,False
+filter_tau,keep 80% of cal (tau=0.7094),ft-small,phone_call,n_kept,21.0,False
+filter_tau,keep 80% of cal (tau=0.7094),ft-small,phone_call,kept_WER_%,24.77876,False
+filter_tau,keep 80% of cal (tau=0.7094),ft-small,phone_call,all_WER_%,51.263,False
+filter_tau,keep 80% of cal (tau=0.7094),ft-small,white_snr0,rejected_%,96.0,False
+filter_tau,keep 80% of cal (tau=0.7094),ft-small,white_snr0,n_kept,8.0,False
+filter_tau,keep 80% of cal (tau=0.7094),ft-small,white_snr0,kept_WER_%,,False
+filter_tau,keep 80% of cal (tau=0.7094),ft-small,white_snr0,all_WER_%,62.19911,False
+filter_tau,keep 80% of cal (tau=0.7094),ft-small,white_snr10,rejected_%,53.5,False
+filter_tau,keep 80% of cal (tau=0.7094),ft-small,white_snr10,n_kept,93.0,False
+filter_tau,keep 80% of cal (tau=0.7094),ft-small,white_snr10,kept_WER_%,26.79822,False
+filter_tau,keep 80% of cal (tau=0.7094),ft-small,white_snr10,all_WER_%,36.61218,False
+filter_tau,keep 80% of cal (tau=0.7094),ft-small,white_snr20,rejected_%,30.0,False
+filter_tau,keep 80% of cal (tau=0.7094),ft-small,white_snr20,n_kept,140.0,False
+filter_tau,keep 80% of cal (tau=0.7094),ft-small,white_snr20,kept_WER_%,22.88349,False
+filter_tau,keep 80% of cal (tau=0.7094),ft-small,white_snr20,all_WER_%,28.9153,False
+filter_tau,keep 80% of cal (tau=0.7094),ft-small,white_snr5,rejected_%,81.0,False
+filter_tau,keep 80% of cal (tau=0.7094),ft-small,white_snr5,n_kept,38.0,False
+filter_tau,keep 80% of cal (tau=0.7094),ft-small,white_snr5,kept_WER_%,23.78472,False
+filter_tau,keep 80% of cal (tau=0.7094),ft-small,white_snr5,all_WER_%,46.68648,False
+filter_tau,keep 90% of cal (tau=0.6739),ft-small,babble_snr0,rejected_%,98.0,True
+filter_tau,keep 90% of cal (tau=0.6739),ft-small,babble_snr0,n_kept,4.0,True
+filter_tau,keep 90% of cal (tau=0.6739),ft-small,babble_snr0,kept_WER_%,,True
+filter_tau,keep 90% of cal (tau=0.6739),ft-small,babble_snr0,all_WER_%,70.19316,True
+filter_tau,keep 90% of cal (tau=0.6739),ft-small,babble_snr10,rejected_%,32.0,True
+filter_tau,keep 90% of cal (tau=0.6739),ft-small,babble_snr10,n_kept,136.0,True
+filter_tau,keep 90% of cal (tau=0.6739),ft-small,babble_snr10,kept_WER_%,27.15736,True
+filter_tau,keep 90% of cal (tau=0.6739),ft-small,babble_snr10,all_WER_%,31.7682,True
+filter_tau,keep 90% of cal (tau=0.6739),ft-small,babble_snr20,rejected_%,16.5,True
+filter_tau,keep 90% of cal (tau=0.6739),ft-small,babble_snr20,n_kept,167.0,True
+filter_tau,keep 90% of cal (tau=0.6739),ft-small,babble_snr20,kept_WER_%,24.34873,True
+filter_tau,keep 90% of cal (tau=0.6739),ft-small,babble_snr20,all_WER_%,27.28083,True
+filter_tau,keep 90% of cal (tau=0.6739),ft-small,babble_snr5,rejected_%,70.5,True
+filter_tau,keep 90% of cal (tau=0.6739),ft-small,babble_snr5,n_kept,59.0,True
+filter_tau,keep 90% of cal (tau=0.6739),ft-small,babble_snr5,kept_WER_%,28.81699,True
+filter_tau,keep 90% of cal (tau=0.6739),ft-small,babble_snr5,all_WER_%,42.40713,True
+filter_tau,keep 90% of cal (tau=0.6739),ft-small,clean,rejected_%,11.5,True
+filter_tau,keep 90% of cal (tau=0.6739),ft-small,clean,n_kept,177.0,True
+filter_tau,keep 90% of cal (tau=0.6739),ft-small,clean,kept_WER_%,23.87417,True
+filter_tau,keep 90% of cal (tau=0.6739),ft-small,clean,all_WER_%,26.30015,True
+filter_tau,keep 90% of cal (tau=0.6739),ft-small,gsm,rejected_%,24.5,True
+filter_tau,keep 90% of cal (tau=0.6739),ft-small,gsm,n_kept,151.0,True
+filter_tau,keep 90% of cal (tau=0.6739),ft-small,gsm,kept_WER_%,27.24125,True
+filter_tau,keep 90% of cal (tau=0.6739),ft-small,gsm,all_WER_%,31.5899,True
+filter_tau,keep 90% of cal (tau=0.6739),ft-small,mulaw,rejected_%,14.5,True
+filter_tau,keep 90% of cal (tau=0.6739),ft-small,mulaw,n_kept,171.0,True
+filter_tau,keep 90% of cal (tau=0.6739),ft-small,mulaw,kept_WER_%,25.2628,True
+filter_tau,keep 90% of cal (tau=0.6739),ft-small,mulaw,all_WER_%,28.17236,True
+filter_tau,keep 90% of cal (tau=0.6739),ft-small,nb8k,rejected_%,20.0,True
+filter_tau,keep 90% of cal (tau=0.6739),ft-small,nb8k,n_kept,160.0,True
+filter_tau,keep 90% of cal (tau=0.6739),ft-small,nb8k,kept_WER_%,25.38688,True
+filter_tau,keep 90% of cal (tau=0.6739),ft-small,nb8k,all_WER_%,29.71768,True
+filter_tau,keep 90% of cal (tau=0.6739),ft-small,opus_16k,rejected_%,13.0,True
+filter_tau,keep 90% of cal (tau=0.6739),ft-small,opus_16k,n_kept,174.0,True
+filter_tau,keep 90% of cal (tau=0.6739),ft-small,opus_16k,kept_WER_%,24.60715,True
+filter_tau,keep 90% of cal (tau=0.6739),ft-small,opus_16k,all_WER_%,27.3997,True
+filter_tau,keep 90% of cal (tau=0.6739),ft-small,opus_8k,rejected_%,30.0,True
+filter_tau,keep 90% of cal (tau=0.6739),ft-small,opus_8k,n_kept,140.0,True
+filter_tau,keep 90% of cal (tau=0.6739),ft-small,opus_8k,kept_WER_%,28.32849,True
+filter_tau,keep 90% of cal (tau=0.6739),ft-small,opus_8k,all_WER_%,34.14562,True
+filter_tau,keep 90% of cal (tau=0.6739),ft-small,phone_call,rejected_%,83.0,True
+filter_tau,keep 90% of cal (tau=0.6739),ft-small,phone_call,n_kept,34.0,True
+filter_tau,keep 90% of cal (tau=0.6739),ft-small,phone_call,kept_WER_%,27.32342,True
+filter_tau,keep 90% of cal (tau=0.6739),ft-small,phone_call,all_WER_%,51.263,True
+filter_tau,keep 90% of cal (tau=0.6739),ft-small,white_snr0,rejected_%,92.5,True
+filter_tau,keep 90% of cal (tau=0.6739),ft-small,white_snr0,n_kept,15.0,True
+filter_tau,keep 90% of cal (tau=0.6739),ft-small,white_snr0,kept_WER_%,33.05785,True
+filter_tau,keep 90% of cal (tau=0.6739),ft-small,white_snr0,all_WER_%,62.19911,True
+filter_tau,keep 90% of cal (tau=0.6739),ft-small,white_snr10,rejected_%,42.5,True
+filter_tau,keep 90% of cal (tau=0.6739),ft-small,white_snr10,n_kept,115.0,True
+filter_tau,keep 90% of cal (tau=0.6739),ft-small,white_snr10,kept_WER_%,28.21705,True
+filter_tau,keep 90% of cal (tau=0.6739),ft-small,white_snr10,all_WER_%,36.61218,True
+filter_tau,keep 90% of cal (tau=0.6739),ft-small,white_snr20,rejected_%,20.5,True
+filter_tau,keep 90% of cal (tau=0.6739),ft-small,white_snr20,n_kept,159.0,True
+filter_tau,keep 90% of cal (tau=0.6739),ft-small,white_snr20,kept_WER_%,24.68819,True
+filter_tau,keep 90% of cal (tau=0.6739),ft-small,white_snr20,all_WER_%,28.9153,True
+filter_tau,keep 90% of cal (tau=0.6739),ft-small,white_snr5,rejected_%,73.5,True
+filter_tau,keep 90% of cal (tau=0.6739),ft-small,white_snr5,n_kept,53.0,True
+filter_tau,keep 90% of cal (tau=0.6739),ft-small,white_snr5,kept_WER_%,30.83141,True
+filter_tau,keep 90% of cal (tau=0.6739),ft-small,white_snr5,all_WER_%,46.68648,True
+filter_tau,keep 95% of cal (tau=0.6206),ft-small,babble_snr0,rejected_%,94.5,False
+filter_tau,keep 95% of cal (tau=0.6206),ft-small,babble_snr0,n_kept,11.0,False
+filter_tau,keep 95% of cal (tau=0.6206),ft-small,babble_snr0,kept_WER_%,36.42384,False
+filter_tau,keep 95% of cal (tau=0.6206),ft-small,babble_snr0,all_WER_%,70.19316,False
+filter_tau,keep 95% of cal (tau=0.6206),ft-small,babble_snr10,rejected_%,17.0,False
+filter_tau,keep 95% of cal (tau=0.6206),ft-small,babble_snr10,n_kept,166.0,False
+filter_tau,keep 95% of cal (tau=0.6206),ft-small,babble_snr10,kept_WER_%,28.63636,False
+filter_tau,keep 95% of cal (tau=0.6206),ft-small,babble_snr10,all_WER_%,31.7682,False
+filter_tau,keep 95% of cal (tau=0.6206),ft-small,babble_snr20,rejected_%,8.5,False
+filter_tau,keep 95% of cal (tau=0.6206),ft-small,babble_snr20,n_kept,183.0,False
+filter_tau,keep 95% of cal (tau=0.6206),ft-small,babble_snr20,kept_WER_%,25.39936,False
+filter_tau,keep 95% of cal (tau=0.6206),ft-small,babble_snr20,all_WER_%,27.28083,False
+filter_tau,keep 95% of cal (tau=0.6206),ft-small,babble_snr5,rejected_%,51.5,False
+filter_tau,keep 95% of cal (tau=0.6206),ft-small,babble_snr5,n_kept,97.0,False
+filter_tau,keep 95% of cal (tau=0.6206),ft-small,babble_snr5,kept_WER_%,32.68054,False
+filter_tau,keep 95% of cal (tau=0.6206),ft-small,babble_snr5,all_WER_%,42.40713,False
+filter_tau,keep 95% of cal (tau=0.6206),ft-small,clean,rejected_%,6.0,False
+filter_tau,keep 95% of cal (tau=0.6206),ft-small,clean,n_kept,188.0,False
+filter_tau,keep 95% of cal (tau=0.6206),ft-small,clean,kept_WER_%,24.94536,False
+filter_tau,keep 95% of cal (tau=0.6206),ft-small,clean,all_WER_%,26.30015,False
+filter_tau,keep 95% of cal (tau=0.6206),ft-small,gsm,rejected_%,15.0,False
+filter_tau,keep 95% of cal (tau=0.6206),ft-small,gsm,n_kept,170.0,False
+filter_tau,keep 95% of cal (tau=0.6206),ft-small,gsm,kept_WER_%,28.35157,False
+filter_tau,keep 95% of cal (tau=0.6206),ft-small,gsm,all_WER_%,31.5899,False
+filter_tau,keep 95% of cal (tau=0.6206),ft-small,mulaw,rejected_%,8.5,False
+filter_tau,keep 95% of cal (tau=0.6206),ft-small,mulaw,n_kept,183.0,False
+filter_tau,keep 95% of cal (tau=0.6206),ft-small,mulaw,kept_WER_%,26.18286,False
+filter_tau,keep 95% of cal (tau=0.6206),ft-small,mulaw,all_WER_%,28.17236,False
+filter_tau,keep 95% of cal (tau=0.6206),ft-small,nb8k,rejected_%,13.0,False
+filter_tau,keep 95% of cal (tau=0.6206),ft-small,nb8k,n_kept,174.0,False
+filter_tau,keep 95% of cal (tau=0.6206),ft-small,nb8k,kept_WER_%,26.53472,False
+filter_tau,keep 95% of cal (tau=0.6206),ft-small,nb8k,all_WER_%,29.71768,False
+filter_tau,keep 95% of cal (tau=0.6206),ft-small,opus_16k,rejected_%,6.5,False
+filter_tau,keep 95% of cal (tau=0.6206),ft-small,opus_16k,n_kept,187.0,False
+filter_tau,keep 95% of cal (tau=0.6206),ft-small,opus_16k,kept_WER_%,25.90966,False
+filter_tau,keep 95% of cal (tau=0.6206),ft-small,opus_16k,all_WER_%,27.3997,False
+filter_tau,keep 95% of cal (tau=0.6206),ft-small,opus_8k,rejected_%,13.5,False
+filter_tau,keep 95% of cal (tau=0.6206),ft-small,opus_8k,n_kept,173.0,False
+filter_tau,keep 95% of cal (tau=0.6206),ft-small,opus_8k,kept_WER_%,30.89237,False
+filter_tau,keep 95% of cal (tau=0.6206),ft-small,opus_8k,all_WER_%,34.14562,False
+filter_tau,keep 95% of cal (tau=0.6206),ft-small,phone_call,rejected_%,77.0,False
+filter_tau,keep 95% of cal (tau=0.6206),ft-small,phone_call,n_kept,46.0,False
+filter_tau,keep 95% of cal (tau=0.6206),ft-small,phone_call,kept_WER_%,29.23077,False
+filter_tau,keep 95% of cal (tau=0.6206),ft-small,phone_call,all_WER_%,51.263,False
+filter_tau,keep 95% of cal (tau=0.6206),ft-small,white_snr0,rejected_%,84.0,False
+filter_tau,keep 95% of cal (tau=0.6206),ft-small,white_snr0,n_kept,32.0,False
+filter_tau,keep 95% of cal (tau=0.6206),ft-small,white_snr0,kept_WER_%,37.01431,False
+filter_tau,keep 95% of cal (tau=0.6206),ft-small,white_snr0,all_WER_%,62.19911,False
+filter_tau,keep 95% of cal (tau=0.6206),ft-small,white_snr10,rejected_%,28.5,False
+filter_tau,keep 95% of cal (tau=0.6206),ft-small,white_snr10,n_kept,143.0,False
+filter_tau,keep 95% of cal (tau=0.6206),ft-small,white_snr10,kept_WER_%,30.94849,False
+filter_tau,keep 95% of cal (tau=0.6206),ft-small,white_snr10,all_WER_%,36.61218,False
+filter_tau,keep 95% of cal (tau=0.6206),ft-small,white_snr20,rejected_%,11.0,False
+filter_tau,keep 95% of cal (tau=0.6206),ft-small,white_snr20,n_kept,178.0,False
+filter_tau,keep 95% of cal (tau=0.6206),ft-small,white_snr20,kept_WER_%,26.35557,False
+filter_tau,keep 95% of cal (tau=0.6206),ft-small,white_snr20,all_WER_%,28.9153,False
+filter_tau,keep 95% of cal (tau=0.6206),ft-small,white_snr5,rejected_%,56.5,False
+filter_tau,keep 95% of cal (tau=0.6206),ft-small,white_snr5,n_kept,87.0,False
+filter_tau,keep 95% of cal (tau=0.6206),ft-small,white_snr5,kept_WER_%,34.33777,False
+filter_tau,keep 95% of cal (tau=0.6206),ft-small,white_snr5,all_WER_%,46.68648,False

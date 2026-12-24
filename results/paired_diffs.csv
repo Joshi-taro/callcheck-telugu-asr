@@ -1,0 +1,145 @@
+comparison,model,condition,estimate,ci_lo,ci_hi,significant
+ECE_T - ECE,ft-tiny,clean,0.00741,-0.01269,0.01808,False
+ECE_T - ECE,ft-tiny,white_snr20,0.001,-0.02091,0.01597,False
+ECE_T - ECE,ft-tiny,white_snr10,0.00525,-0.00989,0.01403,False
+ECE_T - ECE,ft-tiny,white_snr5,0.02568,0.0063,0.03201,True
+ECE_T - ECE,ft-tiny,white_snr0,-0.01353,-0.02616,0.01112,False
+ECE_T - ECE,ft-tiny,babble_snr20,0.00443,-0.01241,0.01356,False
+ECE_T - ECE,ft-tiny,babble_snr10,-0.00074,-0.01676,0.01262,False
+ECE_T - ECE,ft-tiny,babble_snr5,0.01543,0.00111,0.02642,True
+ECE_T - ECE,ft-tiny,babble_snr0,0.00505,-0.01117,0.01591,False
+ECE_T - ECE,ft-tiny,nb8k,0.00046,-0.01808,0.01415,False
+ECE_T - ECE,ft-tiny,mulaw,-0.01125,-0.02516,0.00749,False
+ECE_T - ECE,ft-tiny,gsm,-0.00152,-0.01827,0.01558,False
+ECE_T - ECE,ft-tiny,opus_16k,-0.00818,-0.02138,0.01014,False
+ECE_T - ECE,ft-tiny,opus_8k,0.00591,-0.01409,0.01984,False
+ECE_T - ECE,ft-tiny,phone_call,-0.00876,-0.02352,0.01183,False
+WER(cond) - WER(clean),ft-tiny,white_snr20,6.83507,5.18367,8.4275,True
+ECE(cond) - ECE(clean),ft-tiny,white_snr20,-0.00051,-0.01418,0.01441,False
+WER(cond) - WER(clean),ft-tiny,white_snr10,23.26895,20.88247,25.58481,True
+ECE(cond) - ECE(clean),ft-tiny,white_snr10,0.00422,-0.01613,0.01865,False
+WER(cond) - WER(clean),ft-tiny,white_snr5,35.09658,32.50778,37.63689,True
+ECE(cond) - ECE(clean),ft-tiny,white_snr5,-0.02272,-0.03965,-0.0069,True
+WER(cond) - WER(clean),ft-tiny,white_snr0,52.45171,48.40258,57.3271,True
+ECE(cond) - ECE(clean),ft-tiny,white_snr0,-0.0102,-0.04006,0.02254,False
+WER(cond) - WER(clean),ft-tiny,babble_snr20,2.73403,1.12242,4.43111,True
+ECE(cond) - ECE(clean),ft-tiny,babble_snr20,0.00882,-0.0059,0.0203,False
+WER(cond) - WER(clean),ft-tiny,babble_snr10,15.18574,13.15683,17.09494,True
+ECE(cond) - ECE(clean),ft-tiny,babble_snr10,0.00168,-0.01511,0.01431,False
+WER(cond) - WER(clean),ft-tiny,babble_snr5,32.57058,29.90157,35.06718,True
+ECE(cond) - ECE(clean),ft-tiny,babble_snr5,-0.01337,-0.03241,0.00013,False
+WER(cond) - WER(clean),ft-tiny,babble_snr0,54.82912,51.59971,58.52136,True
+ECE(cond) - ECE(clean),ft-tiny,babble_snr0,-0.03195,-0.04965,-0.01621,True
+WER(cond) - WER(clean),ft-tiny,nb8k,8.20208,6.61102,9.74886,True
+ECE(cond) - ECE(clean),ft-tiny,nb8k,0.00466,-0.01317,0.01647,False
+WER(cond) - WER(clean),ft-tiny,mulaw,3.80386,2.5335,5.15224,True
+ECE(cond) - ECE(clean),ft-tiny,mulaw,0.0067,-0.00884,0.0173,False
+WER(cond) - WER(clean),ft-tiny,gsm,8.46954,6.75513,10.13534,True
+ECE(cond) - ECE(clean),ft-tiny,gsm,0.00459,-0.01288,0.01594,False
+WER(cond) - WER(clean),ft-tiny,opus_16k,1.90193,0.59967,3.09691,True
+ECE(cond) - ECE(clean),ft-tiny,opus_16k,0.00341,-0.01127,0.0131,False
+WER(cond) - WER(clean),ft-tiny,opus_8k,9.89599,8.14509,11.56959,True
+ECE(cond) - ECE(clean),ft-tiny,opus_8k,-0.00301,-0.0179,0.00931,False
+WER(cond) - WER(clean),ft-tiny,phone_call,38.18722,35.59371,40.62173,True
+ECE(cond) - ECE(clean),ft-tiny,phone_call,-0.02022,-0.03867,-0.00566,True
+ECE_T - ECE,ft-base,clean,-0.03934,-0.05952,-0.0169,True
+ECE_T - ECE,ft-base,white_snr20,-0.04355,-0.06247,-0.01732,True
+ECE_T - ECE,ft-base,white_snr10,-0.04096,-0.06239,-0.01498,True
+ECE_T - ECE,ft-base,white_snr5,-0.03436,-0.05703,-0.00654,True
+ECE_T - ECE,ft-base,white_snr0,-0.01949,-0.04712,0.00739,False
+ECE_T - ECE,ft-base,babble_snr20,-0.03489,-0.05699,-0.01187,True
+ECE_T - ECE,ft-base,babble_snr10,-0.04317,-0.06305,-0.01593,True
+ECE_T - ECE,ft-base,babble_snr5,-0.03179,-0.05891,-0.0016,True
+ECE_T - ECE,ft-base,babble_snr0,0.01281,-0.01592,0.03323,False
+ECE_T - ECE,ft-base,nb8k,-0.02915,-0.05437,8e-05,False
+ECE_T - ECE,ft-base,mulaw,-0.04152,-0.06356,-0.01345,True
+ECE_T - ECE,ft-base,gsm,-0.03194,-0.05814,-0.0055,True
+ECE_T - ECE,ft-base,opus_16k,-0.0439,-0.06485,-0.02008,True
+ECE_T - ECE,ft-base,opus_8k,-0.0218,-0.0484,0.00294,False
+ECE_T - ECE,ft-base,phone_call,-0.01709,-0.04262,0.01145,False
+WER(cond) - WER(clean),ft-base,white_snr20,4.72511,3.37243,6.19207,True
+ECE(cond) - ECE(clean),ft-base,white_snr20,0.01164,-0.00144,0.02282,False
+WER(cond) - WER(clean),ft-base,white_snr10,16.84993,14.49831,19.22965,True
+ECE(cond) - ECE(clean),ft-base,white_snr10,0.01112,-0.00429,0.02714,False
+WER(cond) - WER(clean),ft-base,white_snr5,29.47994,26.82756,32.10955,True
+ECE(cond) - ECE(clean),ft-base,white_snr5,5e-05,-0.01833,0.01687,False
+WER(cond) - WER(clean),ft-base,white_snr0,44.42793,41.58534,47.13636,True
+ECE(cond) - ECE(clean),ft-base,white_snr0,-0.01807,-0.03853,0.00211,False
+WER(cond) - WER(clean),ft-base,babble_snr20,2.22883,1.09688,3.56614,True
+ECE(cond) - ECE(clean),ft-base,babble_snr20,0.00397,-0.00698,0.01734,False
+WER(cond) - WER(clean),ft-base,babble_snr10,10.40119,8.55413,12.37284,True
+ECE(cond) - ECE(clean),ft-base,babble_snr10,0.00588,-0.00859,0.01797,False
+WER(cond) - WER(clean),ft-base,babble_snr5,26.35958,23.61671,29.27229,True
+ECE(cond) - ECE(clean),ft-base,babble_snr5,-0.00598,-0.02686,0.01262,False
+WER(cond) - WER(clean),ft-base,babble_snr0,53.52155,50.51357,56.52864,True
+ECE(cond) - ECE(clean),ft-base,babble_snr0,-0.04193,-0.06029,-0.01974,True
+WER(cond) - WER(clean),ft-base,nb8k,5.73551,4.15269,7.27763,True
+ECE(cond) - ECE(clean),ft-base,nb8k,-0.00547,-0.02002,0.00662,False
+WER(cond) - WER(clean),ft-base,mulaw,3.0312,1.82603,4.19183,True
+ECE(cond) - ECE(clean),ft-base,mulaw,0.00075,-0.0114,0.01047,False
+WER(cond) - WER(clean),ft-base,gsm,7.31055,5.79155,8.83711,True
+ECE(cond) - ECE(clean),ft-base,gsm,-0.0012,-0.01488,0.01192,False
+WER(cond) - WER(clean),ft-base,opus_16k,1.60475,0.56547,2.7076,True
+ECE(cond) - ECE(clean),ft-base,opus_16k,0.0046,-0.00585,0.01448,False
+WER(cond) - WER(clean),ft-base,opus_8k,9.06389,7.13226,11.00291,True
+ECE(cond) - ECE(clean),ft-base,opus_8k,-0.00112,-0.0155,0.01442,False
+WER(cond) - WER(clean),ft-base,phone_call,32.89747,30.07557,35.64201,True
+ECE(cond) - ECE(clean),ft-base,phone_call,-0.00858,-0.02725,0.01019,False
+ECE_T - ECE,ft-small,clean,-0.04088,-0.05226,-0.02122,True
+ECE_T - ECE,ft-small,white_snr20,-0.0369,-0.05368,-0.01672,True
+ECE_T - ECE,ft-small,white_snr10,-0.06079,-0.07451,-0.03553,True
+ECE_T - ECE,ft-small,white_snr5,-0.05892,-0.07626,-0.03309,True
+ECE_T - ECE,ft-small,white_snr0,-0.06628,-0.08142,-0.03872,True
+ECE_T - ECE,ft-small,babble_snr20,-0.03465,-0.05051,-0.01254,True
+ECE_T - ECE,ft-small,babble_snr10,-0.03492,-0.05469,-0.01204,True
+ECE_T - ECE,ft-small,babble_snr5,-0.01689,-0.0417,0.00964,False
+ECE_T - ECE,ft-small,babble_snr0,0.01486,-0.01568,0.03584,False
+ECE_T - ECE,ft-small,nb8k,-0.04911,-0.05992,-0.02436,True
+ECE_T - ECE,ft-small,mulaw,-0.05645,-0.06617,-0.033,True
+ECE_T - ECE,ft-small,gsm,-0.05213,-0.06383,-0.02776,True
+ECE_T - ECE,ft-small,opus_16k,-0.04499,-0.05857,-0.02433,True
+ECE_T - ECE,ft-small,opus_8k,-0.05543,-0.06571,-0.034,True
+ECE_T - ECE,ft-small,phone_call,-0.0274,-0.05348,0.00096,False
+WER(cond) - WER(clean),ft-small,white_snr20,2.61516,1.41044,3.83486,True
+ECE(cond) - ECE(clean),ft-small,white_snr20,-0.00201,-0.01298,0.00908,False
+WER(cond) - WER(clean),ft-small,white_snr10,10.31204,8.74745,11.90074,True
+ECE(cond) - ECE(clean),ft-small,white_snr10,0.00915,-0.00464,0.02062,False
+WER(cond) - WER(clean),ft-small,white_snr5,20.38633,18.0303,22.63113,True
+ECE(cond) - ECE(clean),ft-small,white_snr5,0.01449,-0.00171,0.02901,False
+WER(cond) - WER(clean),ft-small,white_snr0,35.89896,33.26595,38.51902,True
+ECE(cond) - ECE(clean),ft-small,white_snr0,0.01873,0.00031,0.03411,True
+WER(cond) - WER(clean),ft-small,babble_snr20,0.98068,-0.12122,2.29638,False
+ECE(cond) - ECE(clean),ft-small,babble_snr20,-0.00473,-0.01478,0.00828,False
+WER(cond) - WER(clean),ft-small,babble_snr10,5.46805,3.93534,7.08209,True
+ECE(cond) - ECE(clean),ft-small,babble_snr10,-0.0008,-0.01488,0.0116,False
+WER(cond) - WER(clean),ft-small,babble_snr5,16.10698,13.83843,18.25863,True
+ECE(cond) - ECE(clean),ft-small,babble_snr5,-0.00375,-0.01994,0.01252,False
+WER(cond) - WER(clean),ft-small,babble_snr0,43.89302,40.69245,47.18912,True
+ECE(cond) - ECE(clean),ft-small,babble_snr0,-0.02646,-0.04144,-0.00593,True
+WER(cond) - WER(clean),ft-small,nb8k,3.41753,1.82341,4.94005,True
+ECE(cond) - ECE(clean),ft-small,nb8k,0.00071,-0.01311,0.01413,False
+WER(cond) - WER(clean),ft-small,mulaw,1.87221,1.0283,2.75085,True
+ECE(cond) - ECE(clean),ft-small,mulaw,0.00786,-0.00176,0.01558,False
+WER(cond) - WER(clean),ft-small,gsm,5.28975,3.84144,6.75935,True
+ECE(cond) - ECE(clean),ft-small,gsm,0.009,-0.00441,0.02008,False
+WER(cond) - WER(clean),ft-small,opus_16k,1.09955,0.09237,2.12137,True
+ECE(cond) - ECE(clean),ft-small,opus_16k,0.00661,-0.00346,0.01462,False
+WER(cond) - WER(clean),ft-small,opus_8k,7.84547,6.08188,9.71538,True
+ECE(cond) - ECE(clean),ft-small,opus_8k,0.017,0.00164,0.02996,True
+WER(cond) - WER(clean),ft-small,phone_call,24.96285,22.27479,27.45688,True
+ECE(cond) - ECE(clean),ft-small,phone_call,-0.00102,-0.02042,0.01886,False
+WER(ft-small) - WER(ft-base),ft-small vs ft-base,clean,-4.90342,-6.64166,-3.18946,True
+WER(ft-small) - WER(ft-base),ft-small vs ft-base,white_snr20,-7.01337,-8.98205,-5.10976,True
+WER(ft-small) - WER(ft-base),ft-small vs ft-base,white_snr10,-11.44131,-13.75237,-9.08274,True
+WER(ft-small) - WER(ft-base),ft-small vs ft-base,white_snr5,-13.99703,-16.1825,-11.86971,True
+WER(ft-small) - WER(ft-base),ft-small vs ft-base,white_snr0,-13.43239,-15.50631,-11.32252,True
+WER(ft-small) - WER(ft-base),ft-small vs ft-base,babble_snr20,-6.15156,-8.03902,-4.44495,True
+WER(ft-small) - WER(ft-base),ft-small vs ft-base,babble_snr10,-9.83655,-11.84521,-7.92105,True
+WER(ft-small) - WER(ft-base),ft-small vs ft-base,babble_snr5,-15.15602,-17.50699,-12.91182,True
+WER(ft-small) - WER(ft-base),ft-small vs ft-base,babble_snr0,-14.53195,-16.81068,-12.18519,True
+WER(ft-small) - WER(ft-base),ft-small vs ft-base,nb8k,-7.2214,-9.09617,-5.41459,True
+WER(ft-small) - WER(ft-base),ft-small vs ft-base,mulaw,-6.06241,-7.91824,-4.20985,True
+WER(ft-small) - WER(ft-base),ft-small vs ft-base,gsm,-6.92422,-8.78825,-5.12892,True
+WER(ft-small) - WER(ft-base),ft-small vs ft-base,opus_16k,-5.40862,-7.17884,-3.68095,True
+WER(ft-small) - WER(ft-base),ft-small vs ft-base,opus_8k,-6.12184,-8.10024,-4.25971,True
+WER(ft-small) - WER(ft-base),ft-small vs ft-base,phone_call,-12.83804,-14.81277,-10.87156,True

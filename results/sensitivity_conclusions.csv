@@ -1,0 +1,26 @@
+conclusion,setting,detail,holds
+"1 hallucination: ft < 10% everywhere, zs-small > 50%","CR>2.40, len>1.5x","ft max 14.0%, zs-small 80.5%",False
+"1 hallucination: ft < 10% everywhere, zs-small > 50%","CR>2.40, len>2.0x","ft max 13.5%, zs-small 80.0%",False
+"1 hallucination: ft < 10% everywhere, zs-small > 50%","CR>2.40, len>3.0x","ft max 13.5%, zs-small 80.0%",False
+"1 hallucination: ft < 10% everywhere, zs-small > 50%","CR>2.95, len>1.5x","ft max 6.5%, zs-small 80.5%",True
+"1 hallucination: ft < 10% everywhere, zs-small > 50%","CR>2.95, len>2.0x","ft max 6.0%, zs-small 80.0%",True
+"1 hallucination: ft < 10% everywhere, zs-small > 50%","CR>2.95, len>3.0x","ft max 6.0%, zs-small 80.0%",True
+"1 hallucination: ft < 10% everywhere, zs-small > 50%","CR>3.50, len>1.5x","ft max 4.5%, zs-small 80.5%",True
+"1 hallucination: ft < 10% everywhere, zs-small > 50%","CR>3.50, len>2.0x","ft max 3.5%, zs-small 80.0%",True
+"1 hallucination: ft < 10% everywhere, zs-small > 50%","CR>3.50, len>3.0x","ft max 3.5%, zs-small 80.0%",True
+2 ECE_T - ECE has the same sign as the main setting,10 equal-width,"sign agreement 91%, T improves ECE in 34/45 cells",False
+3 ft-small phone_call: ECE_T < ECE,10 equal-width,diff -0.0275,True
+2 ECE_T - ECE has the same sign as the main setting,15 equal-width,"sign agreement 100%, T improves ECE in 34/45 cells",True
+3 ft-small phone_call: ECE_T < ECE,15 equal-width,diff -0.0274,True
+2 ECE_T - ECE has the same sign as the main setting,20 equal-width,"sign agreement 96%, T improves ECE in 34/45 cells",False
+3 ft-small phone_call: ECE_T < ECE,20 equal-width,diff -0.0248,True
+2 ECE_T - ECE has the same sign as the main setting,15 equal-mass,"sign agreement 93%, T improves ECE in 33/45 cells",False
+3 ft-small phone_call: ECE_T < ECE,15 equal-mass,diff -0.0253,True
+4 ft-small: kept WER < all WER (conditions with >= 10 kept),keep 70% of cal (tau=0.7540),13/13 conditions,True
+5 ft-small: rejects more on phone_call than clean,keep 70% of cal (tau=0.7540),clean 35% vs phone_call 94%,True
+4 ft-small: kept WER < all WER (conditions with >= 10 kept),keep 80% of cal (tau=0.7094),13/13 conditions,True
+5 ft-small: rejects more on phone_call than clean,keep 80% of cal (tau=0.7094),clean 20% vs phone_call 90%,True
+4 ft-small: kept WER < all WER (conditions with >= 10 kept),keep 90% of cal (tau=0.6739),14/14 conditions,True
+5 ft-small: rejects more on phone_call than clean,keep 90% of cal (tau=0.6739),clean 12% vs phone_call 83%,True
+4 ft-small: kept WER < all WER (conditions with >= 10 kept),keep 95% of cal (tau=0.6206),15/15 conditions,True
+5 ft-small: rejects more on phone_call than clean,keep 95% of cal (tau=0.6206),clean 6% vs phone_call 77%,True
